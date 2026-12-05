@@ -602,7 +602,7 @@
     "name": "#Anime KuronimeXR",
     "internalName": "KuronimeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KuronimeXR.cs3",
-    "version": 3,
+    "version": 4,
     "description": "Kuronime \u2014 Streaming Anime Subtitle Indonesia (#Anime KuronimeXR)",
     "authors": [
       "xr3ed"
@@ -612,12 +612,12 @@
       "Anime",
       "OVA"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kuronime.sbs&size=%size%",
+    "iconUrl": "https://images.kuroni.me/r/1/68/f1/68f17b1a3e1cf725b7faea192c2f859e4700c7ce10d0fd967b0b4a62b324d2c6.png",
     "apiVersion": 1,
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 99650,
-    "fileHash": "sha256-1d7ca39473240fdf90175b40693a89700285c990544c55460abdd489a1047c76"
+    "fileSize": 104791,
+    "fileHash": "sha256-9afc79be2710cdbaefbb66bf5224dc8e71b2b5da493ece18edc44ce9807b5536"
   }
 ]
