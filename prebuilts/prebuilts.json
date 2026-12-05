@@ -192,10 +192,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/V4t4JeQV2Cu9u72hKuqOW5c0IfwcZuuVS1d9PF2uJsW3rlIq-aOMTrT5bABVGaAFTcM=w480-h960-rw",
-    "fileHash": "sha256-3c89b88f59dd487b8d357b8d9586aed534e52d2140aae1e3164069997d0bc268",
+    "fileHash": "sha256-58a3dbb0840fd7fa7c7601ab05b7b5281ce6c5a7b4abc8788114c836be30d706",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 99516,
+    "fileSize": 113089,
     "status": 1,
     "language": "en",
     "authors": [
@@ -204,7 +204,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 54,
+    "version": 55,
     "internalName": "M3UPlaylistPlayer",
     "description": "Add your own m3u playlists",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/M3UPlaylistPlayer.cs3",

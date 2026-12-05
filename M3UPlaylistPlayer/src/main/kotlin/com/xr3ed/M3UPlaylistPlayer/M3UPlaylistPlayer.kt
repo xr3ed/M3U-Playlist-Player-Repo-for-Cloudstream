@@ -497,11 +497,17 @@ class M3UPlaylistPlayer(
         }
 
         val parsedHeaders = item?.headers ?: emptyMap()
-        val headers = if (parsedHeaders.keys.any { it.equals("User-Agent", ignoreCase = true) }) {
+        val initialHeaders = if (parsedHeaders.keys.any { it.equals("User-Agent", ignoreCase = true) }) {
             parsedHeaders
         } else {
             parsedHeaders + mapOf("User-Agent" to lastWorkingUserAgent)
         }
+
+        val resolvedRbtv = if (isM3u8 && RbtvLocalProxy.isRbtvResolverUrl(url)) {
+            RbtvLocalProxy.resolveToLocalUrl(url, initialHeaders)
+        } else null
+        val finalUrl = resolvedRbtv?.playbackUrl ?: url
+        val headers = resolvedRbtv?.headers ?: initialHeaders
         val kodiProps = item?.kodiProps ?: emptyMap()
         val licenseType = kodiProps["inputstream.adaptive.license_type"]
         val licenseKey = kodiProps["inputstream.adaptive.license_key"]
@@ -560,7 +566,7 @@ class M3UPlaylistPlayer(
                 newDrmExtractorLink(
                     this.name,
                     this.name,
-                    url,
+                    finalUrl,
                     type,
                     drmUuid
                 ) {
@@ -590,7 +596,7 @@ class M3UPlaylistPlayer(
                 newExtractorLink(
                     this.name,
                     this.name,
-                    url,
+                    finalUrl,
                     type
                 ) {
                     this.quality = Qualities.Unknown.value
