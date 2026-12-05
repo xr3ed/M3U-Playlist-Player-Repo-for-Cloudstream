@@ -602,7 +602,7 @@
     "name": "#Anime KuronimeXR",
     "internalName": "KuronimeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KuronimeXR.cs3",
-    "version": 1,
+    "version": 2,
     "description": "Kuronime \u2014 Streaming Anime Subtitle Indonesia (#Anime KuronimeXR)",
     "authors": [
       "xr3ed"
@@ -617,7 +617,7 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 84389,
-    "fileHash": "sha256-dc159b5131b0ad309d18d113da49ff1f14743420cbaef7156a09425dedfe1330"
+    "fileSize": 88141,
+    "fileHash": "sha256-3cffc1978f5f57b7aeb14bad84f7a2645fe3e4a8aeb43cddfa6f1e2117dd9cef"
   }
 ]
