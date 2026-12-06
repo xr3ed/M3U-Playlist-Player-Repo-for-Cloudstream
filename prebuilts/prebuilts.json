@@ -233,10 +233,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://oppa.biz&size=%size%",
-    "fileHash": "sha256-db58b32bee0f4c688bc0ad9023b413e72f84e1d6eb0255e9b75a4b446d2f7fa8",
+    "fileHash": "sha256-9f81156995778d41c931e738114efa4250850d810efd5f2f0695bf9e5d9f569f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 71786,
+    "fileSize": 123430,
     "status": 1,
     "language": "id",
     "authors": [
@@ -247,7 +247,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 23,
+    "version": 24,
     "internalName": "OppadramaXR",
     "description": "Oppadrama",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/OppadramaXR.cs3",
