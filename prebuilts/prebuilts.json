@@ -619,5 +619,27 @@
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
     "fileSize": 104791,
     "fileHash": "sha256-9afc79be2710cdbaefbb66bf5224dc8e71b2b5da493ece18edc44ce9807b5536"
+  },
+  {
+    "name": "KlikXXiXR",
+    "internalName": "KlikXXiXR",
+    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KlikXXiXR.cs3",
+    "version": 9,
+    "description": "KlikXXI \u2014 provider film & series subtitle Indonesia dengan pencarian akurat, integrasi TMDb lengkap (logo, backdrop, rating, aktor & episode).",
+    "authors": [
+      "xr3ed"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://klikxxi.app&size=%size%",
+    "apiVersion": 1,
+    "status": 1,
+    "language": "id",
+    "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
+    "fileSize": 141254,
+    "fileHash": "sha256-5fd78f842635366b9a5563f2b6cac83cbca65e94949e95c8a2c33423a7b942ec"
   }
 ]
