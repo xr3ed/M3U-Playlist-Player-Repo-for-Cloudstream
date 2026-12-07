@@ -513,13 +513,12 @@
     "name": "visionXR",
     "internalName": "visionXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/visionXR.cs3",
-    "version": 24,
-    "description": "Nonton TV MNC Group, Olahraga & VOD Vision+",
+    "version": 25,
+    "description": "Nonton Film & Serial VOD Vision+",
     "authors": [
       "xr3ed"
     ],
     "tvTypes": [
-      "Live",
       "Movie",
       "TvSeries"
     ],
@@ -528,8 +527,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 153338,
-    "fileHash": "sha256-96e7b6a3cf2ba4a02cce34b8791280e15b6ea8a02481857bf0ae7c38ee9d51ef"
+    "fileSize": 152632,
+    "fileHash": "sha256-1714bbc4e8ddd87c86d3b2d57bcf2e3207887dc26d7c66f8e32312896eda5b85"
   },
   {
     "name": "#Anime NontonAnimeIDXR",
