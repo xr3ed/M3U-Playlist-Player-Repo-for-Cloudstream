@@ -423,7 +423,7 @@
     "name": "xr3edFlix",
     "internalName": "xr3edFlix",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
-    "version": 82,
+    "version": 83,
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "authors": [
       "xr3ed"
@@ -432,13 +432,13 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://watch-v2.autoembed.app/apple-touch-icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
     "apiVersion": 1,
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 234433,
-    "fileHash": "sha256-3afc1e1b2e8bc581dff6d17417e3f0781f87b2d0d6e247cbd6f81ac13b8a3ec0"
+    "fileSize": 241501,
+    "fileHash": "sha256-ac1dcc7cb568f5cb69b24ebffd1bf801d7d30bdb8476893c7cf2dd8e9b2be7cf"
   },
   {
     "name": "LayarKacaXR",
