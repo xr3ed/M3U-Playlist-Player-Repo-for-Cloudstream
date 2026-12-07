@@ -643,10 +643,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-tfN6FW32t223GCBCSfto/+qRMoyTJ/zQxB390XVOyJU=",
+    "fileHash": "sha256-9PJEZfUpbVPbMnfasZeQIU95S1rN+MhY0E2mHumCR8g=",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 95912,
+    "fileSize": 101084,
     "status": 1,
     "language": "id",
     "authors": [
@@ -655,7 +655,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "DopamineTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Event DopamineTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DopamineTV.cs3",
