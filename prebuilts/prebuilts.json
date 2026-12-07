@@ -22,10 +22,10 @@
     "name": "AnimeSailXR"
   },
   {
-    "fileHash": "sha256-72e688832921136484db25e46ad67cab01761137558a54c418d243f94ed7ce43",
+    "fileHash": "sha256-4c4def1489952bc76a80cdcd2aa041acdd7c2b9e0dddb1847c065ef09d0fe16c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 103180,
+    "fileSize": 108886,
     "status": 1,
     "language": "id",
     "authors": [
@@ -34,7 +34,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 34,
+    "version": 35,
     "internalName": "DracinAIO",
     "description": "Ekstensi Cloudstream untuk menonton drama pendek dari berbagai provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAIO.cs3",
