@@ -7,13 +7,17 @@ import androidx.appcompat.app.AppCompatActivity
 import com.lagradost.cloudstream3.utils.DataStore.setKey
 import com.lagradost.cloudstream3.utils.DataStore.getKey
 
+import com.lagradost.registerBlockedProvider
 import com.lagradost.verifyApp
 import com.xr3ed.BuildConfig
 
 @CloudstreamPlugin
 class M3UPlaylistPlayerPlugin : Plugin() {
     override fun load(context: Context) {
-        verifyApp(context, BuildConfig.CLONER_SIGNATURE, BuildConfig.BYPASS_PASSWORD)
+        if (!verifyApp(context, BuildConfig.CLONER_SIGNATURE, BuildConfig.BYPASS_PASSWORD)) {
+            registerBlockedProvider(this, "M3U Playlist Player")
+            return
+        }
         M3UPlaylistPlayer.context = context
         
         // Migrate legacy SharedPreferences playlists to DataStore (Ultima-compatible)

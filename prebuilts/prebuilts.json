@@ -149,10 +149,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
-    "fileHash": "sha256-727dbdb3ae97b02fb812fa215fc831d479358477a9c2899dd56a136bed536c28",
+    "fileHash": "sha256-0f70f754448fcae133aaf8310711ffa4bf97d02c34ef8ccc971c12366b774a5a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 120470,
+    "fileSize": 124967,
     "status": 1,
     "language": "id",
     "authors": [
@@ -164,7 +164,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "version": 70,
+    "version": 71,
     "internalName": "idliXR",
     "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
