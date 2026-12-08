@@ -5,7 +5,7 @@ rootProject.name = "xr3ed"
 val isCI = System.getenv("CI") == "true"
 val targetTasks = gradle.startParameter.taskNames.joinToString(" ")
 val disabled = if (isCI) {
-    listOf<String>("idliXR", "AnichinXR", "KepalaBergetarXR", "LayarKacaXR", "KlikXXiXR", "GudangFilmXR", "OtakudesuXR", "SportsurgeXR", "RBTVPlus", "HaruFilmXR", "DracinAIO", "SamehadakuXR", "NontonAnimeIDXR", "KuronimeXR", "xr3edFlix", "vidioXR", "wetvXR", "primeXR", "visionXR", "MyHomepage", "DopamineTV")
+    listOf<String>("idliXR", "AnichinXR", "KepalaBergetarXR", "LayarKacaXR", "KlikXXiXR", "GudangFilmXR", "OtakudesuXR", "SportsurgeXR", "RBTVPlus", "HaruFilmXR", "DracinAIO", "SamehadakuXR", "NontonAnimeIDXR", "KuronimeXR", "xr3edFlix", "vidioXR", "wetvXR", "primeXR", "visionXR", "MyHomepage", "DopamineTV", "AnimeSailXR", "M3UPlaylistPlayer")
 } else {
     listOf<String>("AnichinXR", "KepalaBergetarXR", "LayarKacaXR", "KlikXXiXR", "OtakudesuXR", "SamehadakuXR", "NontonAnimeIDXR", "KuronimeXR", "xr3edFlix", "vidioXR", "wetvXR", "primeXR", "visionXR", "MyHomepage").filterNot {
         targetTasks.contains(it, ignoreCase = true)

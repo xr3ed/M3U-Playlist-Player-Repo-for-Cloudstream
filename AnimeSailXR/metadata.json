@@ -1,8 +1,0 @@
-{
-  "pluginClassName": "com.xr3ed.animesail.AnimeSailProviderPlugin",
-  "displayName": "AnimeSailXR",
-  "description": "AnimeSail — Streaming Anime, Donghua Subtitle Indonesia (Improved WIP)",
-  "author": "xr3ed",
-  "version": 16,
-  "tvTypes": ["AnimeMovie", "Anime", "OVA"]
-}
