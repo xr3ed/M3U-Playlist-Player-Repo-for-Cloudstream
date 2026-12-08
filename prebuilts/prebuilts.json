@@ -105,10 +105,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-cf1080125ae048de94c012f20c0b3d9315dd49b9a7546ce23f8d6968605aa33b",
+    "fileHash": "sha256-e91156344456bc4586bcd5f8199af9b04b3f32c705f8116c9b7ddd366c95fc04",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 94430,
+    "fileSize": 103606,
     "status": 1,
     "language": "id",
     "authors": [
@@ -119,7 +119,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 49,
+    "version": 50,
     "internalName": "GudangFilmXR",
     "description": "GudangFilmXR provider modifikasi oleh XR3ED untuk domain aktif 154.203.167.82 dengan auto-gateway resolver Playsobat dan AsiaStream.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/GudangFilmXR.cs3",
@@ -466,7 +466,7 @@
     "name": "wetvXR",
     "internalName": "wetvXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/wetvXR.cs3",
-    "version": 18,
+    "version": 19,
     "description": "Nonton Serial Drama, Anime & Film WeTV (VIP Supported)",
     "authors": [
       "xr3ed"
@@ -483,8 +483,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 138931,
-    "fileHash": "sha256-3e5707dc0f0b1206e855c15c914c31daa2edd62e919013283d95ca56e9351c22"
+    "fileSize": 147212,
+    "fileHash": "sha256-11ae2c01368e5bf935e3922753573b62a1e0e9f1a5abf9ddfe496295e690acd0"
   },
   {
     "name": "vidioXR",
@@ -513,7 +513,7 @@
     "name": "visionXR",
     "internalName": "visionXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/visionXR.cs3",
-    "version": 25,
+    "version": 26,
     "description": "Nonton Film & Serial VOD Vision+",
     "authors": [
       "xr3ed"
@@ -527,8 +527,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 152632,
-    "fileHash": "sha256-1714bbc4e8ddd87c86d3b2d57bcf2e3207887dc26d7c66f8e32312896eda5b85"
+    "fileSize": 161273,
+    "fileHash": "sha256-a44c8ba2f19f8955bfd6fa7153248dc1abf8e91117b574b4034875c335213514"
   },
   {
     "name": "#Anime NontonAnimeIDXR",
