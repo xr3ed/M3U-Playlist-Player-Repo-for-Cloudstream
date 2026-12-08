@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://aghanim.xyz/wp-content/themes/animesail/assets/images/ico.png",
-    "fileHash": "sha256-04c5a068b531d45432eafa88848000c4123c3af7bb88e01f6d3e2e910cbe565f",
+    "fileHash": "sha256-f2bda9bb5fd7bb2dbdd305fa8b5bd69f54c7c439545fd75f7d4355df960ed789",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 89352,
+    "fileSize": 95389,
     "status": 1,
     "language": "id",
     "authors": [
@@ -15,7 +15,7 @@
       "Anime",
       "OVA"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "AnimeSailXR",
     "description": "AnimeSail â€” Streaming Anime, Donghua Subtitle Indonesia (Improved WIP)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/AnimeSailXR.cs3",
@@ -423,7 +423,7 @@
     "name": "xr3edFlix",
     "internalName": "xr3edFlix",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
-    "version": 85,
+    "version": 86,
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "authors": [
       "xr3ed"
@@ -437,8 +437,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 251413,
-    "fileHash": "sha256-e9dc9b618d3c743cb431459a5be74f744eaae898f32b72fc718fbddd2a22d089"
+    "fileSize": 268981,
+    "fileHash": "sha256-ca950f4079cf4b1d85625300c485dbe65d681017d499756842ebf99b323a5631"
   },
   {
     "name": "LayarKacaXR",
