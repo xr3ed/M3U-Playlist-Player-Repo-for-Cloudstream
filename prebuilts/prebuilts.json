@@ -1,10 +1,10 @@
 [
   {
-    "iconUrl": "https://aghanim.xyz/wp-content/themes/animesail/assets/images/ico.png",
-    "fileHash": "sha256-f2bda9bb5fd7bb2dbdd305fa8b5bd69f54c7c439545fd75f7d4355df960ed789",
+    "iconUrl": "https://v1.animesail.xyz/wp-content/themes/animesail/assets/images/ico.png",
+    "fileHash": "sha256-0119a66c9d01314f0c8bdec614740c371554996032a317f25a92d3b5d5dbee2c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 95389,
+    "fileSize": 106333,
     "status": 1,
     "language": "id",
     "authors": [
@@ -15,9 +15,9 @@
       "Anime",
       "OVA"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "AnimeSailXR",
-    "description": "AnimeSail â€” Streaming Anime, Donghua Subtitle Indonesia (Improved WIP)",
+    "description": "AnimeSail — Streaming Anime, Donghua Subtitle Indonesia (Improved WIP)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/AnimeSailXR.cs3",
     "name": "AnimeSailXR"
   },
