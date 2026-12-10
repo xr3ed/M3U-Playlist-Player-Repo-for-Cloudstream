@@ -22,6 +22,28 @@
     "name": "AnimeSailXR"
   },
   {
+    "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
+    "fileHash": "sha256-9b9f4ba06951eaed61bd291b92e3e1aa5c3fdf95baf9785edefde4cac72c6c53",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
+    "fileSize": 102878,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "xr3ed"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "BiliTVXR",
+    "description": "Bilibili TV — Streaming Anime, Film, dan Serial Asia dari bilibili.tv",
+    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BiliTVXR.cs3",
+    "name": "BiliTVXR"
+  },
+  {
     "fileHash": "sha256-0218670f7b76e6fc7f1598d04a3421e2ed69c0ae4d35b464238d08ce9c6300e4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
