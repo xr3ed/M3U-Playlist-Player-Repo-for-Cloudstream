@@ -493,10 +493,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rebahinxxi3.mom&size=%size%",
-    "fileHash": "sha256-7c76d6ea4397a4a09e74a5d294b65c738bc2e1219cb038a65ef8bdefddadb9f5",
+    "fileHash": "sha256-92e835e7adedd205f818c8f8c1565e62c1616340f44be25ec43b69a3e892000b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 116413,
+    "fileSize": 116356,
     "status": 1,
     "language": "id",
     "authors": [
@@ -507,7 +507,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "RebahinXR",
     "description": "RebahinXR — Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.mom.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RebahinXR.cs3",
