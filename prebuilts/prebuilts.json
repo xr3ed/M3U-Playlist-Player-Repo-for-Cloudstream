@@ -729,7 +729,7 @@
     "name": "ViuXR",
     "internalName": "ViuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/ViuXR.cs3",
-    "version": 5,
+    "version": 6,
     "description": "Ekstensi Cloudstream untuk Drama Korea, Asia, Anime, Movie & Variety dari Viu",
     "authors": [
       "xr3ed"
@@ -744,7 +744,7 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 118571,
-    "fileHash": "sha256-6cee6e34b81715f65585fc96276dc564a2cc793ecab7779907b56709b657b1be"
+    "fileSize": 118598,
+    "fileHash": "sha256-b075808b1b39c1b05e59510f2a61a833bc0f2209ed2adcf5dcb2d1987ca5950e"
   }
 ]
