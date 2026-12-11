@@ -493,10 +493,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rebahinxxi3.mom&size=%size%",
-    "fileHash": "sha256-079af0710cae6c69540cd4462c35a31055e3c534f4a68e952c1a8cf136bed5b4",
+    "fileHash": "sha256-fcdb1e1ad251bbb85bc215a191a6c467c2d98ae71a9930323e6549eac4c02187",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 82062,
+    "fileSize": 115775,
     "status": 1,
     "language": "id",
     "authors": [
@@ -507,11 +507,11 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 2,
-    "internalName": "RebahinXXiXR",
-    "description": "RebahinXXiXR — Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.mom.",
-    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RebahinXXiXR.cs3",
-    "name": "RebahinXXiXR"
+    "version": 4,
+    "internalName": "RebahinXR",
+    "description": "RebahinXR — Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.mom.",
+    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RebahinXR.cs3",
+    "name": "RebahinXR"
   },
   {
     "name": "#Anime SamehadakuXR",
@@ -688,7 +688,7 @@
     "name": "xr3edFlix",
     "internalName": "xr3edFlix",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
-    "version": 86,
+    "version": 87,
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "authors": [
       "xr3ed"
@@ -702,8 +702,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 268981,
-    "fileHash": "sha256-ca950f4079cf4b1d85625300c485dbe65d681017d499756842ebf99b323a5631"
+    "fileSize": 275882,
+    "fileHash": "sha256-3cce266a460a3fdf125a801dc85d477680f705c5966427320a39b3081d2cde21"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
