@@ -746,5 +746,48 @@
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
     "fileSize": 118598,
     "fileHash": "sha256-b075808b1b39c1b05e59510f2a61a833bc0f2209ed2adcf5dcb2d1987ca5950e"
+  },
+  {
+    "name": "MyHomepage",
+    "internalName": "MyHomepage",
+    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MyHomepage.cs3",
+    "version": 16,
+    "description": "Beranda Kustom Tanpa Sync",
+    "authors": [
+      "xr3ed"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "status": 1,
+    "language": "id",
+    "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
+    "fileSize": 58704,
+    "fileHash": "sha256-c1348ce53d880b3ee82073a69bb7a8f582466ccc46e574d24d06193070df94d8"
+  },
+  {
+    "name": "#Anime OtakudesuXR",
+    "internalName": "OtakudesuXR",
+    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/OtakudesuXR.cs3",
+    "version": 22,
+    "description": "Otakudesu — Streaming Anime Subtitle Indonesia (#Anime OtakudesuXR)",
+    "authors": [
+      "xr3ed"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://otakudesu.blog&size=%size%",
+    "apiVersion": 1,
+    "status": 1,
+    "language": "id",
+    "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
+    "fileSize": 109464,
+    "fileHash": "sha256-398e29b2c3d2c1169defd3ccad0fee0e7b5835543a82137cce20c931133dce5f"
   }
 ]
