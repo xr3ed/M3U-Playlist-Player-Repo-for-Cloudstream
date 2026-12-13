@@ -751,7 +751,7 @@
         "name": "MyHomepage",
         "internalName": "MyHomepage",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MyHomepage.cs3",
-        "version": 17,
+        "version": 18,
         "description": "Beranda Kustom Tanpa Sync",
         "authors": [
             "xr3ed"
@@ -765,8 +765,8 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 62213,
-        "fileHash": "sha256-22c58606fe40ff04d4aa54724fff4cd735d16e0bc26feb1477d8b0307c65799a"
+        "fileSize": 63015,
+        "fileHash": "sha256-395976420c68c188e532cc3426e32cf0d4b724d097bf52c0ff78aeff195ce125"
     },
     {
         "name": "#Anime OtakudesuXR",
