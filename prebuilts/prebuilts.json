@@ -794,7 +794,7 @@
         "name": "BstationXR",
         "internalName": "BstationXR",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BstationXR.cs3",
-        "version": 1,
+        "version": 2,
         "description": "Bstation (Bilibili TV) — Streaming Anime, Donghua & Film Subtitle Indonesia",
         "authors": [
             "xr3ed"
@@ -809,7 +809,7 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 122175,
-        "fileHash": "sha256-2699a3421118202883c7999fc1efdaa6350bcac05b986913604edbe26c3360b8"
+        "fileSize": 125428,
+        "fileHash": "sha256-911a680a0e29572b0dd92795d246028e9059794ed4dd793db931f3769f19b2d6"
     }
 ]
