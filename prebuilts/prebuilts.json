@@ -816,7 +816,7 @@
         "name": "TokusatsuIndoXR",
         "internalName": "TokusatsuIndoXR",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/TokusatsuIndoXR.cs3",
-        "version": 2,
+        "version": 3,
         "description": "TokusatsuIndo — Streaming Kamen Rider, Super Sentai, Ultraman, Garo & Movie Subtitle Indonesia",
         "authors": [
             "xr3ed"
@@ -832,7 +832,7 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 109374,
-        "fileHash": "sha256-7d9fbae4e66e507b254f1388a203d43dfb9b0b7a7951a321604cfac47c3f0010"
+        "fileSize": 130299,
+        "fileHash": "sha256-35a7bc3d590d2f2705285d20b4733f6a92a189aac79f12ce8194c631e87eefea"
     }
 ]
