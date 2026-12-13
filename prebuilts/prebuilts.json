@@ -46,10 +46,10 @@
     },
     {
         "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
-        "fileHash": "sha256-d4c12f31832ad981fb8be5056a9c37cdaba47b1b6a738d38ae8d407bfa6e3ea2",
+        "fileHash": "sha256-276b1c0e9c32f725b780234f04d5013de0e4f7c52a671df8d5ba08c73cfbb8c1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 135077,
+        "fileSize": 135583,
         "status": 1,
         "language": "id",
         "authors": [
@@ -60,9 +60,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "BiliTVXR",
-        "description": "Bilibili TV — Streaming Anime, Film, dan Serial Asia dari bilibili.tv",
+        "description": "Bilibili TV (UGC) — Video Upload Pengguna, Film, Donghua, Drama & Anime dari bilibili.tv",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BiliTVXR.cs3",
         "name": "BiliTVXR"
     },
