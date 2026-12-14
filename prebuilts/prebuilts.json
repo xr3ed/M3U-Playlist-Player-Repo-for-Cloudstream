@@ -707,10 +707,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
-        "fileHash": "sha256-a39501c1219f8a74a16d36f046b2db7718f9e9bfdb3dc00c6e8bef370df3967b",
+        "fileHash": "sha256-7cf405eb894ac988f407b88cc9affbb243c9a337630e12d4c68121921b2dc248",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 318696,
+        "fileSize": 319844,
         "status": 1,
         "language": "live",
         "authors": [
