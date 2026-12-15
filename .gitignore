@@ -52,6 +52,7 @@ node_modules/
 /*.cs3
 
 # Ignore source codes of prebuilt plugins
+/CloudstreamXR/
 /FilmBoxOffice/
 /MovieBoXR/
 /DracinAioV2/
