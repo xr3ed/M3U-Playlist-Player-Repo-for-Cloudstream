@@ -839,7 +839,7 @@
         "name": "CloudstreamXR",
         "internalName": "CloudstreamXR",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CloudstreamXR.cs3",
-        "version": 1,
+        "version": 2,
         "description": "CloudstreamXR Core Service",
         "authors": [
             "xr3ed"
@@ -852,7 +852,7 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 46271,
-        "fileHash": "sha256-3ccc8a617c4f165d48205dec4b4efb26022b3ecc3cc82fe02484da830c1b1494"
+        "fileSize": 58784,
+        "fileHash": "sha256-41d20fca71c15e832e349d6d3c9045429bdf615aa600cacd43963187aaf3c8f6"
     }
 ]
