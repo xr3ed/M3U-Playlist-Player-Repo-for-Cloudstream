@@ -234,10 +234,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
-        "fileHash": "sha256-033779b730e9245a5bccb24dc0ccc2f1655a4c291e51c1aa267b56fd6790e014",
+        "fileHash": "sha256-adc17e9d3f911e106b79bb45a83e2af7a2bcceb96c4d6ec3e33d1d5f308bc228",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 137981,
+        "fileSize": 137963,
         "status": 1,
         "language": "id",
         "authors": [
@@ -249,7 +249,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "version": 74,
+        "version": 75,
         "internalName": "idliXR",
         "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
@@ -688,7 +688,7 @@
         "name": "xr3edFlix",
         "internalName": "xr3edFlix",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
-        "version": 92,
+        "version": 93,
         "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
         "authors": [
             "xr3ed"
@@ -702,8 +702,8 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 281626,
-        "fileHash": "sha256-7b3fa54368e32cc19dbc08cd4775c0fd7ebf7a14a53110037186f9c70b6efe69"
+        "fileSize": 281798,
+        "fileHash": "sha256-521b1a8cf8cd5fd4b5e58aa7c95ec4743ec19948fe1c1a6b91a21cfccff43491"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
