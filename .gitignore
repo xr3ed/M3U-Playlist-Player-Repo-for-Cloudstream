@@ -99,3 +99,13 @@ assets/*_batch*/
 
 .engine_session
 
+# Local caches, logs, scratch, and internal docs
+/.gradle_cache/
+/.kotlin/
+/.playwright-mcp/
+/docs/superpowers/
+/CLOUDSTREAMXR_TELEMETRY_PLAN.md
+logger*.sqlite
+query.sql
+tmp_*/
+
