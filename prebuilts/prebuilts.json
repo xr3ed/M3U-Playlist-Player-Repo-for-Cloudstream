@@ -517,7 +517,7 @@
     "name": "#Anime SamehadakuXR",
     "internalName": "SamehadakuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SamehadakuXR.cs3",
-    "version": 50,
+    "version": 51,
     "description": "Samehadaku — Streaming & Download Anime Subtitle Indonesia (#Anime SamehadakuXR)",
     "authors": [
       "xr3ed"
@@ -532,8 +532,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 152813,
-    "fileHash": "sha256-34dcc7885945b7bb2bfc6cc53bb53c6e628cd7407852af628746dbaaae8edafc"
+    "fileSize": 153086,
+    "fileHash": "sha256-dcb713b0afb13170185569c341e02e52ed4d20bc1bbf6ea9c7810d3f07d6922c"
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
