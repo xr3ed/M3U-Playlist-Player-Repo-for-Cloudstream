@@ -234,10 +234,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
-        "fileHash": "sha256-c206e181dc428f4fa8c7d710fe7878ae334ebd70d5305c1a2a6ef3da04176784",
+        "fileHash": "sha256-840755a48dfb1007ab4df9329ec58cb5340124c56925ffabef89c1d63602608a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 149054,
+        "fileSize": 150359,
         "status": 1,
         "language": "id",
         "authors": [
@@ -249,7 +249,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "version": 76,
+        "version": 77,
         "internalName": "idliXR",
         "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
@@ -567,9 +567,10 @@
             "xr3ed"
         ],
         "tvTypes": [
-            "Others"
+            "Others",
+            "Movie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "Support",
         "description": "Plugin Support untuk grup Telegram dan Donasi CloudstreamXR.",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/Support.cs3",
@@ -839,7 +840,7 @@
         "name": "CloudstreamXR",
         "internalName": "CloudstreamXR",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CloudstreamXR.cs3",
-        "version": 14,
+        "version": 15,
         "description": "CloudstreamXR Core Service",
         "authors": [
             "xr3ed"
@@ -852,7 +853,7 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 141340,
-        "fileHash": "sha256-8fe979ac2a9f2c0fc22644316c533a2b826e9b1a6a8355562076908e4ba16070"
+        "fileSize": 142669,
+        "fileHash": "sha256-04bef329224794e410c960cd7a2414b760e373a177c434b33e201140e1ff29a6"
     }
 ]
