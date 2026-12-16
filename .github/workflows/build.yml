@@ -38,6 +38,8 @@ jobs:
           # Opsional: Jika user ingin menyuntikkan secrets dari GitHub Repo Secrets
           CLONER_SIGNATURE: ${{ secrets.CLONER_SIGNATURE }}
           BYPASS_PASSWORD: ${{ secrets.BYPASS_PASSWORD }}
+          TELEMETRY_HUB_URL: ${{ secrets.TELEMETRY_HUB_URL }}
+          TELEMETRY_INGEST_KEY: ${{ secrets.TELEMETRY_INGEST_KEY }}
           UPDATE_JSON_URL: ${{ secrets.UPDATE_JSON_URL }}
           FALLBACK_RELEASE_URL: ${{ secrets.FALLBACK_RELEASE_URL }}
           LAYARKACA_MAIN_URL: ${{ secrets.LAYARKACA_MAIN_URL }}

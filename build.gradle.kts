@@ -155,6 +155,7 @@ subprojects {
 
 
         tasks.withType<KotlinJvmCompile> {
+            dependsOn("generateXrSecurityEnv")
             compilerOptions {
                 jvmTarget.set(JvmTarget.JVM_11)
                 freeCompilerArgs.addAll(
@@ -165,6 +166,78 @@ subprojects {
                 )
             }
         }
+    }
+
+    val xrSecGenDir = project.layout.buildDirectory.dir("generated/xrsec/kotlin")
+    tasks.register("generateXrSecurityEnv") {
+        val outDir = xrSecGenDir.get().asFile
+        outputs.dir(outDir)
+        doLast {
+            val maskBytes = ByteArray(16).also { java.security.SecureRandom().nextBytes(it) }
+            val enc = java.util.Base64.getEncoder()
+            fun maskVal(raw: String): String {
+                if (raw.isBlank()) return ""
+                val b = raw.toByteArray(Charsets.UTF_8)
+                val x = ByteArray(b.size) { i -> (b[i].toInt() xor maskBytes[i % maskBytes.size].toInt()).toByte() }
+                return enc.encodeToString(x)
+            }
+            val pkgDir = File(outDir, "com/lagradost")
+            pkgDir.mkdirs()
+            val ktFile = File(pkgDir, "XrSecurityEnv.kt")
+            val maskB64 = enc.encodeToString(maskBytes)
+            val hubB64 = maskVal(getSecret("TELEMETRY_HUB_URL"))
+            val tokB64 = maskVal(getSecret("TELEMETRY_INGEST_KEY"))
+            ktFile.writeText(
+                """
+                package com.lagradost
+
+                internal object XrSecurityEnv {
+                    private const val M = "$maskB64"
+                    private const val H = "$hubB64"
+                    private const val T = "$tokB64"
+
+                    val hubUrl: String by lazy { dec(H) }
+                    val ingestKey: String by lazy { dec(T) }
+
+                    private fun b64Decode(s: String): ByteArray {
+                        try {
+                            val res = android.util.Base64.decode(s, android.util.Base64.DEFAULT)
+                            if (res != null && res.isNotEmpty()) return res
+                        } catch (_: Throwable) {
+                        }
+                        return try {
+                            val cls = Class.forName("java.util.Base64")
+                            val decoder = cls.getMethod("getDecoder").invoke(null)
+                            val decodeMethod = decoder.javaClass.getMethod("decode", String::class.java)
+                            decodeMethod.invoke(decoder, s) as ByteArray
+                        } catch (_: Throwable) {
+                            ByteArray(0)
+                        }
+                    }
+
+                    private fun dec(encoded: String): String {
+                        if (encoded.isBlank() || M.isBlank()) return ""
+                        return try {
+                            val m = b64Decode(M)
+                            val d = b64Decode(encoded)
+                            if (m.isEmpty() || d.isEmpty()) return ""
+                            val o = ByteArray(d.size)
+                            for (i in d.indices) {
+                                o[i] = (d[i].toInt() xor m[i % m.size].toInt()).toByte()
+                            }
+                            String(o, Charsets.UTF_8).trim()
+                        } catch (_: Throwable) {
+                            ""
+                        }
+                    }
+                }
+                """.trimIndent() + "\n"
+            )
+        }
+    }
+
+    afterEvaluate {
+        extensions.findByType(BaseExtension::class.java)?.sourceSets?.getByName("main")?.java?.srcDir(xrSecGenDir)
     }
 
     dependencies {

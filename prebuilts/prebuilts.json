@@ -234,10 +234,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
-        "fileHash": "sha256-adc17e9d3f911e106b79bb45a83e2af7a2bcceb96c4d6ec3e33d1d5f308bc228",
+        "fileHash": "sha256-c206e181dc428f4fa8c7d710fe7878ae334ebd70d5305c1a2a6ef3da04176784",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 137963,
+        "fileSize": 149054,
         "status": 1,
         "language": "id",
         "authors": [
@@ -249,7 +249,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "version": 75,
+        "version": 76,
         "internalName": "idliXR",
         "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
@@ -839,7 +839,7 @@
         "name": "CloudstreamXR",
         "internalName": "CloudstreamXR",
         "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CloudstreamXR.cs3",
-        "version": 13,
+        "version": 14,
         "description": "CloudstreamXR Core Service",
         "authors": [
             "xr3ed"
@@ -852,7 +852,7 @@
         "status": 1,
         "language": "id",
         "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-        "fileSize": 127607,
-        "fileHash": "sha256-21e4e403a493a128276c5c16b402eeb3e6970187c29269cfe2c1886513d14298"
+        "fileSize": 141340,
+        "fileHash": "sha256-8fe979ac2a9f2c0fc22644316c533a2b826e9b1a6a8355562076908e4ba16070"
     }
 ]
