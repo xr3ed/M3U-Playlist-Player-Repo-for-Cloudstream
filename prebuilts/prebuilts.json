@@ -303,7 +303,7 @@
     "name": "#Anime KuronimeXR",
     "internalName": "KuronimeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KuronimeXR.cs3",
-    "version": 10,
+    "version": 11,
     "description": "Kuronime — Streaming Anime Subtitle Indonesia (#Anime KuronimeXR)",
     "authors": [
       "xr3ed"
@@ -318,8 +318,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 140115,
-    "fileHash": "sha256-9e27e89985d2e81d0c05017dcdd73a913d0c5881e1479762b46510775eb62a2e"
+    "fileSize": 140483,
+    "fileHash": "sha256-5e9c938e0fbeee9204f6bc9acfbd64f4309686ce6a4938072826e1eddbb57659"
   },
   {
     "name": "LayarKacaXR",
@@ -385,10 +385,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/MovieBoXR.png",
-    "fileHash": "sha256-e12f948c7bb8af0088b8c7b8c3f01fde56694f803c5e6810756ea9bf164f7b12",
+    "fileHash": "sha256-2681116430388d9f6f9a1e4199c9549a7e4ff0cecf78c7310addc88973d4a2f2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 170436,
+    "fileSize": 170847,
     "status": 1,
     "language": "id",
     "authors": [
@@ -398,7 +398,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 50,
+    "version": 51,
     "internalName": "MovieBoXR",
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MovieBoXR.cs3",
