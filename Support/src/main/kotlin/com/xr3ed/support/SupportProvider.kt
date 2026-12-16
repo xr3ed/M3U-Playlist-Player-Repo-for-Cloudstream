@@ -36,7 +36,7 @@ class SupportProvider(val plugin: Plugin) : MainAPI() {
 
     override var name = "💻 Support CloudstreamXR"
     override var mainUrl = "https://cloudstream.xr/support"
-    override val supportedTypes = setOf(TvType.Others)
+    override val supportedTypes = setOf(TvType.Others, TvType.Movie)
     override var lang = "id"
     override val hasMainPage = true
 
@@ -62,8 +62,8 @@ class SupportProvider(val plugin: Plugin) : MainAPI() {
         }
 
         val list = listOf(
-            newMovieSearchResponse("Grup Telegram CloudstreamXR", "$mainUrl/#telegram", TvType.Others) { this.posterUrl = telegramPoster },
-            newMovieSearchResponse("Donasi & Support Pengembang", "$mainUrl/#donasi", TvType.Others) { this.posterUrl = donasiPoster }
+            newMovieSearchResponse("", "$mainUrl/#telegram", TvType.Others) { this.posterUrl = telegramPoster },
+            newMovieSearchResponse("", "$mainUrl/#donasi", TvType.Others) { this.posterUrl = donasiPoster }
         )
         return newHomePageResponse(request.name, list, hasNext = false)
     }
@@ -72,7 +72,7 @@ class SupportProvider(val plugin: Plugin) : MainAPI() {
         val isTelegram = url.contains("telegram") || url.contains("t.me")
         val isDonasi = url.contains("donasi") || url.contains("lynk.id")
 
-        val title = if (isTelegram) "Grup Telegram CloudstreamXR" else "Donasi & Support Pengembang"
+        val title = ""
         val poster = if (isTelegram) {
             "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/support_telegram.webp"
         } else {
