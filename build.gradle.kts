@@ -187,6 +187,7 @@ subprojects {
             val maskB64 = enc.encodeToString(maskBytes)
             val hubB64 = maskVal(getSecret("TELEMETRY_HUB_URL"))
             val tokB64 = maskVal(getSecret("TELEMETRY_INGEST_KEY"))
+            val lpkB64 = maskVal(getSecret("HUB_LEASE_PUBLIC_KEY"))
             ktFile.writeText(
                 """
                 package com.lagradost
@@ -195,9 +196,11 @@ subprojects {
                     private const val M = "$maskB64"
                     private const val H = "$hubB64"
                     private const val T = "$tokB64"
+                    private const val P = "$lpkB64"
 
                     val hubUrl: String by lazy { dec(H) }
                     val ingestKey: String by lazy { dec(T) }
+                    val leasePubKey: String by lazy { dec(P) }
 
                     private fun b64Decode(s: String): ByteArray {
                         try {
