@@ -3,7 +3,7 @@
     "name": "#Donghua AnichinXR",
     "internalName": "AnichinXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/AnichinXR.cs3",
-    "version": 91,
+    "version": 92,
     "description": "Anichin Moe modifikasi oleh XR3ED",
     "authors": [
       "sad25kag",
@@ -19,15 +19,15 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 192924,
-    "fileHash": "sha256-ad8378246c3cb215517f31d01c6e4389cd079833d16fb81a26a576d9da1da8ec"
+    "fileSize": 193318,
+    "fileHash": "sha256-2d78d2daaac48879b1ed9038feeefd808786f3c3a079807a4ebeb9d28dbb99b8"
   },
   {
     "iconUrl": "https://v1.animesail.xyz/wp-content/themes/animesail/assets/images/ico.png",
-    "fileHash": "sha256-71d161411ecd0f6465b55edd7fb942e3c7285bcde30a56625dab13f286ce4237",
+    "fileHash": "sha256-afc42730a4d698053e1e8588047ab583a181bd133064eedf3307edb7e8c00391",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 142633,
+    "fileSize": 142945,
     "status": 1,
     "language": "id",
     "authors": [
@@ -38,7 +38,7 @@
       "Anime",
       "OVA"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "AnimeSailXR",
     "description": "AnimeSail — Streaming Anime, Donghua Subtitle Indonesia (Improved WIP)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/AnimeSailXR.cs3",
@@ -46,10 +46,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
-    "fileHash": "sha256-6687ee19d376cd445fb9bfa8e762b621c78983b7ab46ba6098bff9fbabef2f97",
+    "fileHash": "sha256-388024896e7cabd35a0d6695293f37cf35b2f4c527b6399062dcbaecb0b3bf6d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 173279,
+    "fileSize": 173614,
     "status": 1,
     "language": "id",
     "authors": [
@@ -60,7 +60,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "BiliTVXR",
     "description": "Bilibili TV (UGC) — Video Upload Pengguna, Film, Donghua, Drama & Anime dari bilibili.tv",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BiliTVXR.cs3",
@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-83eab973ccd9d2b8e138561e05b35eda8906d1b036c88a6f7389d9d23080a198",
+    "fileHash": "sha256-4c92ad308829bed83115924ddf412fbf511041b2c46a7e6d995ba0ee8941731e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 161983,
+    "fileSize": 162359,
     "status": 1,
     "language": "id",
     "authors": [
@@ -80,7 +80,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "BoneTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Sport Event BoneTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BoneTV.cs3",
@@ -88,10 +88,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-f5af1f2e48f2fafa57bd4383059fe490373c2296be9180c361e72260ee799f2a",
+    "fileHash": "sha256-7ebe5bfe40b36eeba9d9928933b3f832e76391d894d628f0996c0267bed01ec9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 167107,
+    "fileSize": 167490,
     "status": 1,
     "language": "id",
     "authors": [
@@ -100,17 +100,17 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "DopamineTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Event DopamineTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DopamineTV.cs3",
     "name": "DopamineTV"
   },
   {
-    "fileHash": "sha256-8be20005fe2a3dd7b9d6ae16974a25b05fde004d5795c2f9f90980b56d9ba001",
+    "fileHash": "sha256-c66bac009295e36127e3d9d4cff63aaef9c44ac0b2ac5ad27ef09b29e4faf2bd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 154429,
+    "fileSize": 154760,
     "status": 1,
     "language": "id",
     "authors": [
@@ -119,17 +119,17 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 43,
+    "version": 44,
     "internalName": "DracinAIO",
     "description": "Ekstensi Cloudstream untuk menonton drama pendek dari berbagai provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAIO.cs3",
     "name": "DracinAIO"
   },
   {
-    "fileHash": "sha256-ef6c2e83ceb24597a3bd13440df15d491ddbb8936196b54eecb3e7de7f38ef19",
+    "fileHash": "sha256-dbbf8eed3d0532e9bd27588fe8cef005d81c2c0b6625bb62a9eeaa21ac7bbdbd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 153618,
+    "fileSize": 153904,
     "status": 1,
     "language": "id",
     "authors": [
@@ -138,7 +138,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 99,
+    "version": 100,
     "internalName": "DracinAioV2",
     "description": "Ekstensi DracinAio V2 - #Dracin All in One [Backup]",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAioV2.cs3",
@@ -146,10 +146,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.dubbindo.site&sz=%size%",
-    "fileHash": "sha256-5e61d42657bdb3c7ae658f1f97ab0434d1dc06ded6936ac0781dc3df64cb658e",
+    "fileHash": "sha256-963888cea037baaaf3a16a14a0e332882c84815dddbdbbedeb778ad48fee4bda",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 141738,
+    "fileSize": 142031,
     "status": 1,
     "language": "id",
     "authors": [
@@ -162,7 +162,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 23,
+    "version": 24,
     "internalName": "DubIndoXR",
     "description": "Dubbindo â€” status terbatas: provider masih dapat memuat sebagian link, tetapi banyak konten di website sumber sedang processing/mati, poster kosong, atau media tidak dapat diputar.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DubIndoXR.cs3",
@@ -170,10 +170,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-3e6c759514d396151bc0a3eebb1ccb5de73001ece74dd198524b876c62c1e66f",
+    "fileHash": "sha256-c433dbb1775c1d29cd49e48777a28ca83c214506f3c9747f416d02e844fbbb87",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 177662,
+    "fileSize": 177956,
     "status": 1,
     "language": "id",
     "authors": [
@@ -182,7 +182,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "FilmBoxOffice",
     "description": "Plugin untuk Film Box Office Baru dengan dukungan login akun Google Drive Premium.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/FilmBoxOffice.cs3",
@@ -190,10 +190,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-92c922b96e3386799bdd3943814b3ed8e6b8d06dd610787c90eea73b20018401",
+    "fileHash": "sha256-f83682e8a575022b0e05496070da7f05aa41290abef9c533afceab9e45dc2a1f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 139983,
+    "fileSize": 140311,
     "status": 1,
     "language": "id",
     "authors": [
@@ -204,7 +204,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 56,
+    "version": 57,
     "internalName": "GudangFilmXR",
     "description": "GudangFilmXR provider modifikasi oleh XR3ED untuk domain aktif 154.203.167.82 dengan auto-gateway resolver Playsobat dan AsiaStream.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/GudangFilmXR.cs3",
@@ -212,10 +212,10 @@
   },
   {
     "iconUrl": "https://harufilm.eu.cc/images/apple-touch-icon.png",
-    "fileHash": "sha256-883b391b3b0e479f7bdc6dc88f81f9b34068b2a55248cb679e84152a7ff9c844",
+    "fileHash": "sha256-3c4a451856f5896311cdac8b3a86707c3b7d13681d7a49588969ee569e3f50f4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 149885,
+    "fileSize": 150181,
     "status": 1,
     "language": "id",
     "authors": [
@@ -226,7 +226,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "HaruFilmXR",
     "description": "HaruFilm â€” Streaming Film, Series, Anime, dan Dokumenter Subtitle Indonesia.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/HaruFilmXR.cs3",
@@ -234,10 +234,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
-    "fileHash": "sha256-d0ecae784ae3545ef0b46e0aba24423646857c504722ccb48d7fbe5abc889f23",
+    "fileHash": "sha256-4bf0112de88afa76d2648d79b311c7d42d284cce2d79b78293054deef811cf70",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 174475,
+    "fileSize": 174858,
     "status": 1,
     "language": "id",
     "authors": [
@@ -249,7 +249,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "version": 83,
+    "version": 84,
     "internalName": "idliXR",
     "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
@@ -259,7 +259,7 @@
     "name": "KepalaBergetarXR",
     "internalName": "KepalaBergetarXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KepalaBergetarXR.cs3",
-    "version": 12,
+    "version": 13,
     "description": "Kepala Bergetar â€” Tonton Drama Melayu, Telefilem & Filem Online",
     "authors": [
       "xr3ed"
@@ -270,8 +270,8 @@
       "Movie"
     ],
     "iconUrl": "https://kepalabergetar.cfd/wp-content/uploads/2023/08/fav.png",
-    "fileHash": "sha256-b2184b716dc0ef1588799d3ed393daa02be673672628e5f3e76ea45b9d9f36c3",
-    "fileSize": 116732,
+    "fileHash": "sha256-5ae215868ea93b6fe4f87ed4e1b7b4406db301a19225e0c5a1b206dd0a78cdf7",
+    "fileSize": 117101,
     "apiVersion": 1,
     "status": 1,
     "language": "ms",
@@ -281,7 +281,7 @@
     "name": "KlikXXiXR",
     "internalName": "KlikXXiXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KlikXXiXR.cs3",
-    "version": 16,
+    "version": 17,
     "description": "KlikXXI — provider film & series subtitle Indonesia dengan pencarian akurat, integrasi TMDb lengkap (logo, backdrop, rating, aktor & episode).",
     "authors": [
       "xr3ed"
@@ -296,14 +296,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 186365,
-    "fileHash": "sha256-7a593801ab8457c26cf583d37fdbc7fc44c0ede24f21ac364bd2efb5df72bf1d"
+    "fileSize": 186702,
+    "fileHash": "sha256-b623920c8eb49635890bced84bea3d288117acc0844ef5a7ee412cf4487c73d7"
   },
   {
     "name": "#Anime KuronimeXR",
     "internalName": "KuronimeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KuronimeXR.cs3",
-    "version": 12,
+    "version": 13,
     "description": "Kuronime — Streaming Anime Subtitle Indonesia (#Anime KuronimeXR)",
     "authors": [
       "xr3ed"
@@ -318,14 +318,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 149686,
-    "fileHash": "sha256-09b5595fe4c53dc610a2379a7779b410d0a2ef379de77773deb110dbf2ea1604"
+    "fileSize": 150000,
+    "fileHash": "sha256-c10ded0e999b7671d7ded8a8a153012796b2155e482ca05831645524ae1ed696"
   },
   {
     "name": "LayarKacaXR",
     "internalName": "LayarKacaXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/LayarKacaXR.cs3",
-    "version": 23,
+    "version": 24,
     "description": "LayarKaca â€” provider film dan series subtitle Indonesia dengan kategori LK21/Nontondrama lengkap serta parser API/player yang diperkuat.",
     "authors": [
       "xr3ed"
@@ -340,8 +340,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 189742,
-    "fileHash": "sha256-830c4d0772add83da2e6e8b423b39007e8295ce46e1243f034897c044a629cea"
+    "fileSize": 190019,
+    "fileHash": "sha256-82a21cbe1ce141b841c8754128c327f86b56466248f092629c7fb47a1cd746ad"
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
@@ -365,10 +365,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/V4t4JeQV2Cu9u72hKuqOW5c0IfwcZuuVS1d9PF2uJsW3rlIq-aOMTrT5bABVGaAFTcM=w480-h960-rw",
-    "fileHash": "sha256-8ee236f143210476193e25ba5482dfd82795799b51ad87e691083a035779668b",
+    "fileHash": "sha256-2fb4b3a504358f6f0906b6397412db50eabc888e6193234ce474e79cc07b73e0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 158248,
+    "fileSize": 158532,
     "status": 1,
     "language": "en",
     "authors": [
@@ -377,7 +377,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 63,
+    "version": 64,
     "internalName": "M3UPlaylistPlayer",
     "description": "Add your own m3u playlists",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/M3UPlaylistPlayer.cs3",
@@ -385,10 +385,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/MovieBoXR.png",
-    "fileHash": "sha256-330afb6d75730275b8e278c941229b42f315c0e04c485b203a88c1077c52a7fb",
+    "fileHash": "sha256-360cc0ca93d3eafd356835c91d28298ba429fa1570eff8daeb38a5a4cba3eff4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 184576,
+    "fileSize": 184841,
     "status": 1,
     "language": "id",
     "authors": [
@@ -398,7 +398,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 53,
+    "version": 54,
     "internalName": "MovieBoXR",
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MovieBoXR.cs3",
@@ -408,7 +408,7 @@
     "name": "#Anime NontonAnimeIDXR",
     "internalName": "NontonAnimeIDXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/NontonAnimeIDXR.cs3",
-    "version": 51,
+    "version": 52,
     "description": "NontonAnimeID — Streaming Anime Subtitle Indonesia (#Anime NontonAnimeIDXR)",
     "authors": [
       "xr3ed"
@@ -423,15 +423,15 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 206947,
-    "fileHash": "sha256-02c969bce6bace5354286723d81b2d9736c97c15d7f681a4c2dddcc5fc70104f"
+    "fileSize": 207297,
+    "fileHash": "sha256-e2a95ddb219d427c8b2dedc64c82ec0ba42bfd3b2f1c7f6ed7820b1032e2b927"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://oppa.biz&size=%size%",
-    "fileHash": "sha256-91134c0105f007447f96ab4ca4894f1f961200b3842711990a093d203941e18a",
+    "fileHash": "sha256-21ada064969f3fbacf33334bd3c95bda1919dc5bbd8cbffc7fe65588997e75c6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 197047,
+    "fileSize": 197454,
     "status": 1,
     "language": "id",
     "authors": [
@@ -442,7 +442,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 34,
+    "version": 35,
     "internalName": "OppadramaXR",
     "description": "Oppadrama",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/OppadramaXR.cs3",
@@ -452,7 +452,7 @@
     "name": "primeXR",
     "internalName": "primeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/primeXR.cs3",
-    "version": 9,
+    "version": 10,
     "description": "Nonton Film & Serial Prime Video (Widevine DRM & VIP Supported)",
     "authors": [
       "xr3ed"
@@ -468,15 +468,15 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 112261,
-    "fileHash": "sha256-6fff12d2259efaf0188959a1a3339faf3618b5aff83ce5b9b13903a0f35a8c55"
+    "fileSize": 112632,
+    "fileHash": "sha256-5d2b759409a6a7696c1a5681f402ac834687c67fc2f13ce919cecde2bf8cd908"
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-f8f3f8cbd3b820a7e8b82870ba37a18e434c8883e61764b9b02d56db11332ffc",
+    "fileHash": "sha256-97efdd070d30921da500f26e7bbad4040a858f2c9591f69b0136368868baeb56",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 126811,
+    "fileSize": 127179,
     "status": 1,
     "language": "id",
     "authors": [
@@ -485,7 +485,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 86,
+    "version": 87,
     "internalName": "RBTVPlus",
     "description": "Ekstensi Cloudstream untuk streaming olahraga langsung dari RBTV+",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RBTVPlus.cs3",
@@ -493,10 +493,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rebahinxxi3.mom&size=%size%",
-    "fileHash": "sha256-4554f3c71affa7a01dbaf0cc81ecbdd836562e94433c87e6b4c9dee46be2e18a",
+    "fileHash": "sha256-140890ad34cb5342565f5073744acdd9a1e61589413dc20478183f48d50e1e7a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 162057,
+    "fileSize": 162405,
     "status": 1,
     "language": "id",
     "authors": [
@@ -507,7 +507,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "RebahinXR",
     "description": "RebahinXR — Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.mom.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RebahinXR.cs3",
@@ -517,7 +517,7 @@
     "name": "#Anime SamehadakuXR",
     "internalName": "SamehadakuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SamehadakuXR.cs3",
-    "version": 52,
+    "version": 53,
     "description": "Samehadaku — Streaming & Download Anime Subtitle Indonesia (#Anime SamehadakuXR)",
     "authors": [
       "xr3ed"
@@ -532,15 +532,15 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 162257,
-    "fileHash": "sha256-7c3210fbfd17d0391275057b64df7efde36f7477350ea33aaef4c933311d5741"
+    "fileSize": 162538,
+    "fileHash": "sha256-950a30e4e7e04256f60f536622401b6707410b7e8044347ed033a1001cb23816"
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-9fe9e075efce0f80a862be492f7d4a5f41c4abeca97b28b12715d0831e54de87",
+    "fileHash": "sha256-9dcefb42fe5cbe8bd7a863abf02aea1d405ac335a879bba092b3c924cbda85ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 107653,
+    "fileSize": 107987,
     "status": 1,
     "language": "id",
     "authors": [
@@ -549,7 +549,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 27,
+    "version": 28,
     "internalName": "SportsurgeXR",
     "description": "Ekstensi Cloudstream untuk streaming olahraga langsung dari SportsurgeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SportsurgeXR.cs3",
@@ -557,10 +557,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/support_icon.png",
-    "fileHash": "sha256-df8578253ad49a63868c797c4bfa95873761c34330016ac81c9b72bc6c497ef1",
+    "fileHash": "sha256-2f75ef71a9eee5a1d2db3bffee82ce9c06eda1ce28d02bc6b308efeb1bf8d707",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 62044,
+    "fileSize": 86891,
     "status": 1,
     "language": "id",
     "authors": [
@@ -570,7 +570,7 @@
       "Others",
       "Movie"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "Support",
     "description": "Plugin Support untuk grup Telegram dan Donasi CloudstreamXR.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/Support.cs3",
@@ -578,10 +578,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/TestBox.png",
-    "fileHash": "sha256-6d92831f46934a447f9ab1af86ba3f961663bde2be00ef1a617a800331a91a00",
+    "fileHash": "sha256-29232dbdcb6f072aad446c16412fee15c88b707a2fe085bc5b5e4e2ae004ba3a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 63177,
+    "fileSize": 109791,
     "status": 1,
     "language": "id",
     "authors": [
@@ -591,7 +591,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "TestBox",
     "description": "TestBox â€“ Movies, Series & TV powered by Vibox with auto-refresh guest token",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/TestBox.cs3",
@@ -601,7 +601,7 @@
     "name": "vidioXR",
     "internalName": "vidioXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/vidioXR.cs3",
-    "version": 106,
+    "version": 107,
     "description": "Nonton Film, Sinetron & Series Vidio (TV & Mobile Platinum VIP Auto-Synced)",
     "authors": [
       "xr3ed"
@@ -617,14 +617,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 241008,
-    "fileHash": "sha256-e047c0d73d84ecd8b3caa0b0886a4005af62023bc28221cbafa4322821653b18"
+    "fileSize": 241403,
+    "fileHash": "sha256-7eb71d9a9cb627687b70e2d25677f19691d516552d46e8a114a62e99b02462a4"
   },
   {
     "name": "visionXR",
     "internalName": "visionXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/visionXR.cs3",
-    "version": 33,
+    "version": 34,
     "description": "Nonton Film & Serial VOD Vision+",
     "authors": [
       "xr3ed"
@@ -638,14 +638,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 198427,
-    "fileHash": "sha256-4f4c4994297375c7dcccedac6b2f22033eef44996866c2debf6e80b3dd506f5e"
+    "fileSize": 198710,
+    "fileHash": "sha256-b0a6aae2ad3614d335e9727f5037db03ffa557ac39935e18869f7d9e3a7db33f"
   },
   {
     "name": "wetvXR",
     "internalName": "wetvXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/wetvXR.cs3",
-    "version": 26,
+    "version": 27,
     "description": "Nonton Serial Drama, Anime & Film WeTV (VIP Supported)",
     "authors": [
       "xr3ed"
@@ -662,15 +662,15 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 184354,
-    "fileHash": "sha256-945f05a036e3286e463528ba861afe95501be4eb37d02ad5ff928b0ba674ac53"
+    "fileSize": 184707,
+    "fileHash": "sha256-6b266eadd7d23871f49c0a64e2dcd8f6a7ab14766612db93666190021f16e5d9"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-334b02bf737248b38a88c6c4764820a881a8f2cc104e77080d7ccdfb4d4f2b7d",
+    "fileHash": "sha256-24352b0fa640e22b064165f913da6088b2bcc2ee3f98db9398bbe639b47f100e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 177447,
+    "fileSize": 177723,
     "status": 1,
     "language": "id",
     "authors": [
@@ -679,7 +679,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 43,
+    "version": 44,
     "internalName": "WIFI-MOVIE",
     "description": "Plugin untuk Film Box Office Baru dengan dukungan login akun Google Drive Premium.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/WIFI-MOVIE.cs3",
@@ -689,7 +689,7 @@
     "name": "xr3edFlix",
     "internalName": "xr3edFlix",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
-    "version": 103,
+    "version": 104,
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "authors": [
       "xr3ed"
@@ -703,15 +703,15 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 325522,
-    "fileHash": "sha256-938e6298b3d9e39f8b104583bc95250daddbeb847cdd51c56cbaf7e979cca488"
+    "fileSize": 325844,
+    "fileHash": "sha256-213674476927e61cdae0332185426f80a18ffa1679b03144442b5c6f13a21de0"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
-    "fileHash": "sha256-dec882d16fe35bf9b644a8a11fe93a8be646bdf9bfb1667c4e5f63c9ddc53e76",
+    "fileHash": "sha256-d01c6e8e76ada17b77903ab9f576e6716da4b319ac43947855d1a29d4f473e68",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 357590,
+    "fileSize": 357853,
     "status": 1,
     "language": "live",
     "authors": [
@@ -720,7 +720,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 180,
+    "version": 181,
     "internalName": "xr3edTV",
     "description": "Siaran Langsung Olahraga Realtime (Live Sports) dan Saluran TV 24/7 Nasional maupun Mancanegara",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edTV.cs3",
@@ -730,7 +730,7 @@
     "name": "ViuXR",
     "internalName": "ViuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/ViuXR.cs3",
-    "version": 12,
+    "version": 13,
     "description": "Ekstensi Cloudstream untuk Drama Korea, Asia, Anime, Movie & Variety dari Viu",
     "authors": [
       "xr3ed"
@@ -745,8 +745,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 155494,
-    "fileHash": "sha256-bef6acc8cc19eb48e5452f445c3c4061663a9c2b7b96bc3d33b14f4e36ab5aef"
+    "fileSize": 155751,
+    "fileHash": "sha256-46e82543a0d0302ee048f353b3d8e55e964f59b3d284d7abacef821eea08604c"
   },
   {
     "name": "MyHomepage",
@@ -773,7 +773,7 @@
     "name": "#Anime OtakudesuXR",
     "internalName": "OtakudesuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/OtakudesuXR.cs3",
-    "version": 29,
+    "version": 30,
     "description": "Otakudesu — Streaming Anime Subtitle Indonesia (#Anime OtakudesuXR)",
     "authors": [
       "xr3ed"
@@ -788,14 +788,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 145441,
-    "fileHash": "sha256-71793a1c03c129c89a77f3f56999b9d97c85ffdcfff878c937ae626acaf4cc99"
+    "fileSize": 145729,
+    "fileHash": "sha256-48a533441a7383caa906a3dcfca3a20e1318e6fe5a46e4df9543460abb006bb3"
   },
   {
     "name": "BstationXR",
     "internalName": "BstationXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BstationXR.cs3",
-    "version": 10,
+    "version": 11,
     "description": "Bstation (Bilibili TV) — Streaming Anime, Donghua & Film Subtitle Indonesia",
     "authors": [
       "xr3ed"
@@ -810,14 +810,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 177625,
-    "fileHash": "sha256-2bdbddcf0666c2bf06145f5286ffb9eee2e7938ec332de30d6ab7e285eee88eb"
+    "fileSize": 177902,
+    "fileHash": "sha256-9ab9e2316b1f4b0cb6c7c73f306d2e47ef2733f80f697ab6d8e25e3d09f2a8fd"
   },
   {
     "name": "TokusatsuIndoXR",
     "internalName": "TokusatsuIndoXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/TokusatsuIndoXR.cs3",
-    "version": 12,
+    "version": 13,
     "description": "TokusatsuIndo — Streaming Kamen Rider, Super Sentai, Ultraman, Garo & Movie Subtitle Indonesia",
     "authors": [
       "xr3ed"
@@ -833,14 +833,14 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 195915,
-    "fileHash": "sha256-31af20359733a5055bdfd2b8ed318848530a1048bd3ea201ebaf39b7ba0229db"
+    "fileSize": 196313,
+    "fileHash": "sha256-511fba70c08c4befe5010e300897152eafec3b3ad905109de2fa256a3febcb49"
   },
   {
     "name": "CloudstreamXR",
     "internalName": "CloudstreamXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CloudstreamXR.cs3",
-    "version": 30,
+    "version": 31,
     "description": "CloudstreamXR Core Service",
     "authors": [
       "xr3ed"
@@ -853,7 +853,7 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 202352,
-    "fileHash": "sha256-747731c4941c67c8c9f907a6664f4d43daabb6d6421f4cf6471d4c43a3a4acad"
+    "fileSize": 202489,
+    "fileHash": "sha256-eb06399c76deb0d2b4dbcc8c505e3de0850b1c09763cca2de311f7754de9578b"
   }
 ]
