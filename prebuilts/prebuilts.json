@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-c198789adf61a0e68433112a07100974b5f0720b127b712409280f4fb1c8b182",
+    "fileHash": "sha256-83eab973ccd9d2b8e138561e05b35eda8906d1b036c88a6f7389d9d23080a198",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 161927,
+    "fileSize": 161983,
     "status": 1,
     "language": "id",
     "authors": [
@@ -80,7 +80,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "BoneTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Sport Event BoneTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BoneTV.cs3",
@@ -365,10 +365,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/V4t4JeQV2Cu9u72hKuqOW5c0IfwcZuuVS1d9PF2uJsW3rlIq-aOMTrT5bABVGaAFTcM=w480-h960-rw",
-    "fileHash": "sha256-cb6ce459562a394685019feb90a57114fa3f03b9fbe096d4ad054f74536d1d81",
+    "fileHash": "sha256-8ee236f143210476193e25ba5482dfd82795799b51ad87e691083a035779668b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 158037,
+    "fileSize": 158248,
     "status": 1,
     "language": "en",
     "authors": [
@@ -377,7 +377,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 62,
+    "version": 63,
     "internalName": "M3UPlaylistPlayer",
     "description": "Add your own m3u playlists",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/M3UPlaylistPlayer.cs3",
@@ -452,7 +452,7 @@
     "name": "primeXR",
     "internalName": "primeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/primeXR.cs3",
-    "version": 8,
+    "version": 9,
     "description": "Nonton Film & Serial Prime Video (Widevine DRM & VIP Supported)",
     "authors": [
       "xr3ed"
@@ -468,8 +468,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 111827,
-    "fileHash": "sha256-d0d0eb85ae7d43d90c69941223df58f240abbce15975197df536bcddf0c23261"
+    "fileSize": 112261,
+    "fileHash": "sha256-6fff12d2259efaf0188959a1a3339faf3618b5aff83ce5b9b13903a0f35a8c55"
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
@@ -645,7 +645,7 @@
     "name": "wetvXR",
     "internalName": "wetvXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/wetvXR.cs3",
-    "version": 25,
+    "version": 26,
     "description": "Nonton Serial Drama, Anime & Film WeTV (VIP Supported)",
     "authors": [
       "xr3ed"
@@ -662,8 +662,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 184209,
-    "fileHash": "sha256-d889a57d266a251f947abab098ea54c476b539eda0d449587175c87e84571c5f"
+    "fileSize": 184354,
+    "fileHash": "sha256-945f05a036e3286e463528ba861afe95501be4eb37d02ad5ff928b0ba674ac53"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
@@ -708,10 +708,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
-    "fileHash": "sha256-f1b40a47096f55b09b6760bc89bc85f94d57851df53e5c408642be12f3755d13",
+    "fileHash": "sha256-dec882d16fe35bf9b644a8a11fe93a8be646bdf9bfb1667c4e5f63c9ddc53e76",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 357504,
+    "fileSize": 357590,
     "status": 1,
     "language": "live",
     "authors": [
@@ -720,7 +720,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 179,
+    "version": 180,
     "internalName": "xr3edTV",
     "description": "Siaran Langsung Olahraga Realtime (Live Sports) dan Saluran TV 24/7 Nasional maupun Mancanegara",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edTV.cs3",
@@ -773,7 +773,7 @@
     "name": "#Anime OtakudesuXR",
     "internalName": "OtakudesuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/OtakudesuXR.cs3",
-    "version": 28,
+    "version": 29,
     "description": "Otakudesu — Streaming Anime Subtitle Indonesia (#Anime OtakudesuXR)",
     "authors": [
       "xr3ed"
@@ -788,8 +788,8 @@
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 145455,
-    "fileHash": "sha256-13da1e19e9debed062f2bf979d73b8eb3780b80399d1d2646e7240d59e5dae99"
+    "fileSize": 145441,
+    "fileHash": "sha256-71793a1c03c129c89a77f3f56999b9d97c85ffdcfff878c937ae626acaf4cc99"
   },
   {
     "name": "BstationXR",
