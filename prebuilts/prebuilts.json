@@ -88,10 +88,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
-    "fileHash": "sha256-43f2cf6e58f84d5a1e0e3d40ab54eebf3dd0e7cfde742ab008ca33daf0d17df3",
+    "fileHash": "sha256-5eeba5c33e3324b9d1868fcf3819e521be16421d945549b26823fafeed3a9841",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 110229,
+    "fileSize": 111343,
     "status": 1,
     "language": "id",
     "authors": [
@@ -102,7 +102,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "BstationXR",
     "description": "Bstation (Bilibili TV) - Streaming Anime, Donghua & Film Subtitle Indonesia",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BstationXR.cs3",
@@ -771,10 +771,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.viu.com&size=%size%",
-    "fileHash": "sha256-66d5aede5c5bda33dd4f152d51a7d3ed99cf0637d61636905de7603bbd724043",
+    "fileHash": "sha256-aaadc1394126eb9e193afeaab4763100e536bb0357370b5aa3409042b2dae0cc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 97859,
+    "fileSize": 99230,
     "status": 1,
     "language": "id",
     "authors": [
@@ -785,7 +785,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "ViuXR",
     "description": "Ekstensi Cloudstream untuk Drama Korea, Asia, Anime, Movie & Variety dari Viu",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/ViuXR.cs3",
