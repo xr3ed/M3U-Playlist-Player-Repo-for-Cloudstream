@@ -188,10 +188,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drama.sansekai.my.id&size=%size%",
-    "fileHash": "sha256-eebf925aac37f248bd820104604bdc0870d234405a76ece1b572cb6b74cae2e0",
+    "fileHash": "sha256-caee338ba0166dadd65bc3968527b9e42e24bd5017fdacc00830c398562dcddb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 95949,
+    "fileSize": 105790,
     "status": 1,
     "language": "id",
     "authors": [
@@ -200,7 +200,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 2,
+    "version": 11,
     "internalName": "DracinAioV3",
     "description": "Ekstensi DracinAio V3 - #Dracin All in One v.3 (SekaiDrama + Turnstile)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAioV3.cs3",
