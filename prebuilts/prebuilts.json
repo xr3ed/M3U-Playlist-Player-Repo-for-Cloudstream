@@ -773,7 +773,7 @@
     "name": "#Anime OtakudesuXR",
     "internalName": "OtakudesuXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/OtakudesuXR.cs3",
-    "version": 30,
+    "version": 31,
     "description": "Otakudesu — Streaming Anime Subtitle Indonesia (#Anime OtakudesuXR)",
     "authors": [
       "xr3ed"
@@ -783,13 +783,13 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://otakudesu.blog&size=%size%",
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://otakudesu.show&size=%size%",
     "apiVersion": 1,
     "status": 1,
     "language": "id",
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 145729,
-    "fileHash": "sha256-48a533441a7383caa906a3dcfca3a20e1318e6fe5a46e4df9543460abb006bb3"
+    "fileSize": 86204,
+    "fileHash": "sha256-e5abf4d7433ea9638ed24ea8a3ecc95074031198504279e0d32f6049e0c95bea"
   },
   {
     "name": "BstationXR",
