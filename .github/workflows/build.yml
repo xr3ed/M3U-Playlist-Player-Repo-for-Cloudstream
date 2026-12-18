@@ -125,34 +125,32 @@ jobs:
       - name: Collect Build Artifacts
         run: |
           mkdir -p build-out
-          # Cari semua file .cs3 hasil kompilasi dan salin ke folder build-out (abaikan folder build-out itu sendiri)
-          find . -path "./build-out" -prune -o -name "*.cs3" -exec cp {} build-out/ \;
+          # Salin hanya file .cs3 hasil kompilasi modul yang ada di Git (abaikan prebuilts, build-out, folder backup)
+          find . -maxdepth 3 -path "*/build/*.cs3" ! -path "./viuXR_direct_backup/*" -exec cp {} build-out/ \;
           
-          # Salin file metadata manifest index
+          # Salin file metadata manifest index dari hasil build CI (atau fallback array kosong jika semua modul memakai prebuilts)
           if [ -f "build/plugins.json" ]; then
             cp build/plugins.json build-out/plugins.json
-            
-            # Gabungkan dengan prebuilts (M3UPlaylistPlayer, AnimeSuge, SubscriptionManager)
-            node prebuilts/merge_plugins.cjs
-            
-            # Rekalkuasi fileHash dan fileSize dari cs3 AKTUAL di build-out
-            # Ini memastikan hash di manifest selalu cocok dengan file cs3 yang di-deploy
-            python3 recalculate_hashes.py
-
-            
-            # Buat cadangan list menggunakan URL jsDelivr CDN
-            cp build-out/plugins.json build-out/plugins-jsdelivr.json
-            sed -i 's|https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/|https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@builds/|g' build-out/plugins-jsdelivr.json
-
-            # Buat file index repositori xr3ed.json (Khusus GitHub Raw Murni)
-            echo '{"name": "M3U Playlist Player Repo", "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png", "description": "M3U Playlist Player extension for Cloudstream", "manifestVersion": 1, "pluginLists": ["https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/plugins.json"]}' > build-out/xr3ed.json
-
-            # Buat file index repositori xr3ed-jsdelivr.json (Khusus jsDelivr CDN Murni)
-            echo '{"name": "M3U Playlist Player Repo (jsDelivr)", "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png", "description": "M3U Playlist Player extension for Cloudstream (jsDelivr Backup)", "manifestVersion": 1, "pluginLists": ["https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@builds/plugins-jsdelivr.json"]}' > build-out/xr3ed-jsdelivr.json
-            echo "Artifacts collected successfully!"
           else
-            echo "Error: plugins.json not found in build/ directory!" && exit 1
+            echo "[]" > build-out/plugins.json
           fi
+
+          # Gabungkan seluruh biner & metadata dari prebuilts/
+          node prebuilts/merge_plugins.cjs
+
+          # Rekalkulasi fileHash dan fileSize dari .cs3 AKTUAL di build-out
+          python3 recalculate_hashes.py
+
+          # Buat cadangan list menggunakan URL jsDelivr CDN
+          cp build-out/plugins.json build-out/plugins-jsdelivr.json
+          sed -i 's|https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/|https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@builds/|g' build-out/plugins-jsdelivr.json
+
+          # Buat file index repositori xr3ed.json (Khusus GitHub Raw Murni)
+          echo '{"name": "M3U Playlist Player Repo", "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png", "description": "M3U Playlist Player extension for Cloudstream", "manifestVersion": 1, "pluginLists": ["https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/plugins.json"]}' > build-out/xr3ed.json
+
+          # Buat file index repositori xr3ed-jsdelivr.json (Khusus jsDelivr CDN Murni)
+          echo '{"name": "M3U Playlist Player Repo (jsDelivr)", "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png", "description": "M3U Playlist Player extension for Cloudstream (jsDelivr Backup)", "manifestVersion": 1, "pluginLists": ["https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@builds/plugins-jsdelivr.json"]}' > build-out/xr3ed-jsdelivr.json
+          echo "Artifacts collected successfully! ($(ls -1 build-out/*.cs3 | wc -l) plugins)"
 
 
       - name: Deploy to builds Branch

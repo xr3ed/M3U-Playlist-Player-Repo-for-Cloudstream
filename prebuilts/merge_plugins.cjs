@@ -40,9 +40,18 @@ const pluginMap = new Map();
 plugins.forEach(p => pluginMap.set(p.internalName || p.name, p));
 
 prebuilts.forEach(p => {
+  const key = p.internalName || p.name;
+  const existing = pluginMap.get(key);
+  const existingCs3 = path.join(buildOutDir, `${key}.cs3`);
+  // Keep freshly CI-built artifact when it has a strictly newer version than prebuilts
+  if (existing && Number(existing.version || 0) > Number(p.version || 0) && fs.existsSync(existingCs3)) {
+    console.log(`Keeping newer CI-built ${key} (v${existing.version} > prebuilt v${p.version})`);
+    return;
+  }
+
   // Also copy the .cs3 file to build-out
-  const srcCs3 = path.join(prebuiltsDir, `${p.internalName || p.name}.cs3`);
-  const destCs3 = path.join(buildOutDir, `${p.internalName || p.name}.cs3`);
+  const srcCs3 = path.join(prebuiltsDir, `${key}.cs3`);
+  const destCs3 = path.join(buildOutDir, `${key}.cs3`);
   
   if (fs.existsSync(srcCs3)) {
     fs.copyFileSync(srcCs3, destCs3);
@@ -66,7 +75,7 @@ prebuilts.forEach(p => {
     console.warn(`Warning: prebuilt file ${srcCs3} not found!`);
   }
   
-  pluginMap.set(p.internalName || p.name, p);
+  pluginMap.set(key, p);
 });
 
 const mergedPlugins = Array.from(pluginMap.values());

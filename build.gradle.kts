@@ -1,5 +1,12 @@
 import com.android.build.gradle.BaseExtension
+import com.android.tools.r8.CompilationMode
+import com.android.tools.r8.OutputMode
+import com.android.tools.r8.R8
+import com.android.tools.r8.R8Command
+import com.android.tools.r8.origin.Origin
 import com.lagradost.cloudstream3.gradle.CloudstreamExtension
+import com.lagradost.cloudstream3.gradle.tasks.CompileDexTask
+import org.gradle.api.attributes.Attribute
 import org.gradle.kotlin.dsl.register
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
@@ -241,6 +248,108 @@ subprojects {
 
     afterEvaluate {
         extensions.findByType(BaseExtension::class.java)?.sourceSets?.getByName("main")?.java?.srcDir(xrSecGenDir)
+
+        val enableR8 = !project.hasProperty("skipR8")
+        val debugCompileJars = configurations.findByName("debugCompileClasspath")
+            ?.incoming
+            ?.artifactView {
+                lenient(true)
+                attributes.attribute(Attribute.of("artifactType", String::class.java), "android-classes-jar")
+            }
+            ?.files
+
+        tasks.withType(CompileDexTask::class.java).configureEach {
+            inputs.property("xrR8Enabled", enableR8)
+            inputs.property("xrR8RuleVersion", 3)
+            if (debugCompileJars != null) {
+                inputs.files(debugCompileJars)
+            }
+            doLast {
+                if (!enableR8) return@doLast
+                val dexOutFile = outputFile.get().asFile
+                val pluginCls = pluginClassFile.get().asFile.takeIf { it.isFile }?.readText()?.trim().orEmpty()
+                if (pluginCls.isBlank()) {
+                    throw IllegalStateException("R8 requires non-empty pluginClassFile for ${project.name}")
+                }
+
+                val programFiles = linkedSetOf<java.nio.file.Path>()
+                input.files.forEach { f ->
+                    if (f.isDirectory) {
+                        f.walkTopDown()
+                            .filter { it.isFile && it.name.endsWith(".class", ignoreCase = true) }
+                            .forEach { programFiles.add(it.toPath()) }
+                    } else if (f.isFile && (f.name.endsWith(".jar", ignoreCase = true) || f.name.endsWith(".class", ignoreCase = true))) {
+                        programFiles.add(f.toPath())
+                    }
+                }
+                if (programFiles.isEmpty()) return@doLast
+
+                val libFiles = linkedSetOf<java.nio.file.Path>()
+                bootClasspath.files.filter { it.isFile && it.name.endsWith(".jar", ignoreCase = true) }.forEach {
+                    libFiles.add(it.toPath())
+                }
+                debugCompileJars?.files?.filter { it.isFile && it.name.endsWith(".jar", ignoreCase = true) }?.forEach {
+                    libFiles.add(it.toPath())
+                }
+
+                val rules = listOf(
+                    "-dontwarn **",
+                    "-ignorewarnings",
+                    "-allowaccessmodification",
+                    "-overloadaggressively",
+                    "-repackageclasses 'o'",
+                    "-renamesourcefileattribute SourceFile",
+                    "-keepattributes *Annotation*,RuntimeVisibleAnnotations,RuntimeVisibleParameterAnnotations,AnnotationDefault,Signature,InnerClasses,EnclosingMethod",
+                    "-keep class kotlin.Metadata { *; }",
+                    "-keep public class $pluginCls { public <init>(); public void load(...); }",
+                    "-keep,allowshrinking class * extends com.lagradost.cloudstream3.MainAPI { public <init>(...); }",
+                    "-keep,allowshrinking class * extends com.lagradost.cloudstream3.utils.ExtractorApi { public <init>(...); }",
+                    "-keep class * extends com.fasterxml.jackson.core.type.TypeReference { *; }",
+                    "-keep class * extends com.google.gson.reflect.TypeToken { *; }",
+                    "-keep @com.fasterxml.jackson.annotation.JsonIgnoreProperties class ** { *; }",
+                    "-keep @kotlinx.serialization.Serializable class ** { *; }",
+                    "-keepclassmembers class * { @kotlinx.serialization.SerialName <fields>; @com.fasterxml.jackson.annotation.JsonProperty <fields>; @com.fasterxml.jackson.annotation.JsonProperty <methods>; @com.google.gson.annotations.SerializedName <fields>; }",
+                    "-keepclasseswithmembers,allowshrinking class * { public *** component1(); *; }",
+                )
+
+                val r8StageDir = dexOutFile.parentFile.resolve("r8-dex-stage")
+                r8StageDir.deleteRecursively()
+                r8StageDir.mkdirs()
+                val mapFile = dexOutFile.parentFile.resolve("r8-mapping.txt")
+                val seedsFile = dexOutFile.parentFile.resolve("r8-seeds.txt")
+
+                val cmdBuilder = R8Command.builder()
+                    .setMode(CompilationMode.RELEASE)
+                    .setProguardCompatibility(false)
+                    .setDisableTreeShaking(false)
+                    .setDisableMinification(false)
+                    .setMinApiLevel(minSdk.get())
+                    .addProgramFiles(programFiles)
+                    .addLibraryFiles(libFiles)
+                    .addProguardConfiguration(rules, Origin.unknown())
+                    .setOutput(r8StageDir.toPath(), OutputMode.DexIndexed)
+                    .setProguardMapOutputPath(mapFile.toPath())
+                    .setProguardSeedsConsumer(object : com.android.tools.r8.StringConsumer {
+                        val sb = StringBuilder()
+                        override fun accept(s: String, handler: com.android.tools.r8.DiagnosticsHandler) { sb.append(s) }
+                        override fun finished(handler: com.android.tools.r8.DiagnosticsHandler) { seedsFile.writeText(sb.toString()) }
+                    })
+
+                R8.run(cmdBuilder.build())
+
+                val r8Dex = r8StageDir.resolve("classes.dex")
+                if (!r8Dex.isFile || r8Dex.length() == 0L) {
+                    throw IllegalStateException("R8 did not produce classes.dex for ${project.name}")
+                }
+                dexOutFile.parentFile.listFiles()
+                    ?.filter { it.isFile && it.name.startsWith("classes") && it.name.endsWith(".dex") }
+                    ?.forEach { it.delete() }
+                r8StageDir.listFiles()
+                    ?.filter { it.isFile && it.name.endsWith(".dex") }
+                    ?.forEach { f -> f.copyTo(dexOutFile.parentFile.resolve(f.name), overwrite = true) }
+                logger.lifecycle("R8 obfuscated ${project.name} -> ${dexOutFile.name} (${dexOutFile.length()} bytes)")
+            }
+        }
     }
 
     dependencies {
