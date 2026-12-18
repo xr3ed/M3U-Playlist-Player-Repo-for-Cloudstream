@@ -750,10 +750,10 @@
   },
   {
     "iconUrl": "https://www.visionplus.id/favicon.ico",
-    "fileHash": "sha256-de6768d542573a4cfc4ff4d8050c1ac3374dc033d385bcf0fe6847a0387bfa08",
+    "fileHash": "sha256-d4114820f021f62633436469e4607946e1571af20cdfa057e68b9f44edcf9756",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 118616,
+    "fileSize": 116739,
     "status": 1,
     "language": "id",
     "authors": [
@@ -763,7 +763,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "visionXR",
     "description": "Nonton Film & Serial VOD Vision+",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/visionXR.cs3",
