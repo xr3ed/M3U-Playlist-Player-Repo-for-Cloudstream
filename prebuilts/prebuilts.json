@@ -188,10 +188,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://drama.sansekai.my.id&size=%size%",
-    "fileHash": "sha256-60bec7ac115062fca4af91ef610cc049779804cf5d18bab0631fa2f4239c28bf",
+    "fileHash": "sha256-eebf925aac37f248bd820104604bdc0870d234405a76ece1b572cb6b74cae2e0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 85045,
+    "fileSize": 95949,
     "status": 1,
     "language": "id",
     "authors": [
@@ -200,7 +200,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DracinAioV3",
     "description": "Ekstensi DracinAio V3 - #Dracin All in One v.3 (SekaiDrama + Turnstile)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAioV3.cs3",
@@ -597,11 +597,11 @@
     "name": "RBTVPlus"
   },
   {
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rebahinxxi3.mom&size=%size%",
-    "fileHash": "sha256-3630c6b3ed07acadd5fc2dfb4a6d65d7acf0001f541196db2f3f70f9eec35062",
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rebahinxxi3.website&size=%size%",
+    "fileHash": "sha256-3a87210ee961e79994b1efb34129df9261914d21c4b4d4fb013bc3110535e67b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 94409,
+    "fileSize": 96426,
     "status": 1,
     "language": "id",
     "authors": [
@@ -612,9 +612,9 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "RebahinXR",
-    "description": "RebahinXR â€” Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.mom.",
+    "description": "RebahinXR â€” Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.website.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RebahinXR.cs3",
     "name": "RebahinXR"
   },
