@@ -309,7 +309,7 @@ subprojects {
                     "-keep @com.fasterxml.jackson.annotation.JsonIgnoreProperties class ** { *; }",
                     "-keep @kotlinx.serialization.Serializable class ** { *; }",
                     "-keepclassmembers class * { @kotlinx.serialization.SerialName <fields>; @com.fasterxml.jackson.annotation.JsonProperty <fields>; @com.fasterxml.jackson.annotation.JsonProperty <methods>; @com.google.gson.annotations.SerializedName <fields>; }",
-                    "-keepclasseswithmembers,allowshrinking class * { public *** component1(); *; }",
+                    "-keepclasseswithmembers class * { public *** component1(); *; }",
                 )
 
                 val r8StageDir = dexOutFile.parentFile.resolve("r8-dex-stage")
