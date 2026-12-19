@@ -53,6 +53,7 @@ node_modules/
 
 # Ignore source codes of prebuilt plugins
 /CloudstreamXR/
+/Support/
 /FilmBoxOffice/
 /MovieBoXR/
 /DracinAioV2/
