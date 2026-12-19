@@ -771,10 +771,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.viu.com&size=%size%",
-    "fileHash": "sha256-aaadc1394126eb9e193afeaab4763100e536bb0357370b5aa3409042b2dae0cc",
+    "fileHash": "sha256-6cc08f588c367e2ec44f9c07802bb5f6b6709c6e5687b78f76f2a1caae7c0d9d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 99230,
+    "fileSize": 99769,
     "status": 1,
     "language": "id",
     "authors": [
@@ -785,7 +785,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "ViuXR",
     "description": "Ekstensi Cloudstream untuk Drama Korea, Asia, Anime, Movie & Variety dari Viu",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/ViuXR.cs3",
