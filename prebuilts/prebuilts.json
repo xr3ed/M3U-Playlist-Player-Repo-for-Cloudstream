@@ -662,10 +662,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/support_icon.png",
-    "fileHash": "sha256-65f6604f677b29dd104766efd034b3b0d27572d2d5c47f029934873c2e1f1ddc",
+    "fileHash": "sha256-74484a44a09fcbfae331756352f57c1c0e9d9c2f9dbe5a6f9866a659bd17e57b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 9976,
+    "fileSize": 10776,
     "status": 1,
     "language": "id",
     "authors": [
@@ -675,7 +675,7 @@
       "Others",
       "Movie"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "Support",
     "description": "Plugin Support untuk grup Telegram dan Donasi CloudstreamXR.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/Support.cs3",
