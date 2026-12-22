@@ -110,4 +110,6 @@ assets/*_batch*/
 logger*.sqlite
 query.sql
 tmp_*/
+/gradle/local_security*.tmpl
+/gradle/local_security*.gradle.kts
 

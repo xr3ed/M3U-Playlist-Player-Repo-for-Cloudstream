@@ -176,8 +176,12 @@ subprojects {
     }
 
     val xrSecGenDir = project.layout.buildDirectory.dir("generated/xrsec/kotlin")
+    val xrSecTemplateFile = rootProject.file("gradle/local_security_env.tmpl")
     tasks.register("generateXrSecurityEnv") {
         val outDir = xrSecGenDir.get().asFile
+        if (xrSecTemplateFile.isFile) {
+            inputs.file(xrSecTemplateFile)
+        }
         outputs.dir(outDir)
         doLast {
             val maskBytes = ByteArray(16).also { java.security.SecureRandom().nextBytes(it) }
@@ -191,58 +195,16 @@ subprojects {
             val pkgDir = File(outDir, "com/lagradost")
             pkgDir.mkdirs()
             val ktFile = File(pkgDir, "XrSecurityEnv.kt")
-            val maskB64 = enc.encodeToString(maskBytes)
-            val hubB64 = maskVal(getSecret("TELEMETRY_HUB_URL"))
-            val tokB64 = maskVal(getSecret("TELEMETRY_INGEST_KEY"))
-            val lpkB64 = maskVal(getSecret("HUB_LEASE_PUBLIC_KEY"))
-            ktFile.writeText(
-                """
-                package com.lagradost
-
-                internal object XrSecurityEnv {
-                    private const val M = "$maskB64"
-                    private const val H = "$hubB64"
-                    private const val T = "$tokB64"
-                    private const val P = "$lpkB64"
-
-                    val hubUrl: String by lazy { dec(H) }
-                    val ingestKey: String by lazy { dec(T) }
-                    val leasePubKey: String by lazy { dec(P) }
-
-                    private fun b64Decode(s: String): ByteArray {
-                        try {
-                            val res = android.util.Base64.decode(s, android.util.Base64.DEFAULT)
-                            if (res != null && res.isNotEmpty()) return res
-                        } catch (_: Throwable) {
-                        }
-                        return try {
-                            val cls = Class.forName("java.util.Base64")
-                            val decoder = cls.getMethod("getDecoder").invoke(null)
-                            val decodeMethod = decoder.javaClass.getMethod("decode", String::class.java)
-                            decodeMethod.invoke(decoder, s) as ByteArray
-                        } catch (_: Throwable) {
-                            ByteArray(0)
-                        }
-                    }
-
-                    private fun dec(encoded: String): String {
-                        if (encoded.isBlank() || M.isBlank()) return ""
-                        return try {
-                            val m = b64Decode(M)
-                            val d = b64Decode(encoded)
-                            if (m.isEmpty() || d.isEmpty()) return ""
-                            val o = ByteArray(d.size)
-                            for (i in d.indices) {
-                                o[i] = (d[i].toInt() xor m[i % m.size].toInt()).toByte()
-                            }
-                            String(o, Charsets.UTF_8).trim()
-                        } catch (_: Throwable) {
-                            ""
-                        }
-                    }
-                }
-                """.trimIndent() + "\n"
-            )
+            if (xrSecTemplateFile.isFile) {
+                val content = xrSecTemplateFile.readText(Charsets.UTF_8)
+                    .replace("__MASK_B64__", enc.encodeToString(maskBytes))
+                    .replace("__HUB_B64__", maskVal(getSecret("TELEMETRY_HUB_URL")))
+                    .replace("__TOK_B64__", maskVal(getSecret("TELEMETRY_INGEST_KEY")))
+                    .replace("__LPK_B64__", maskVal(getSecret("HUB_LEASE_PUBLIC_KEY")))
+                ktFile.writeText(content, Charsets.UTF_8)
+            } else if (ktFile.exists()) {
+                ktFile.delete()
+            }
         }
     }
 
@@ -260,7 +222,7 @@ subprojects {
 
         tasks.withType(CompileDexTask::class.java).configureEach {
             inputs.property("xrR8Enabled", enableR8)
-            inputs.property("xrR8RuleVersion", 3)
+            inputs.property("xrR8RuleVersion", getSecret("XR_R8_RULE_VERSION").ifBlank { "1" })
             if (debugCompileJars != null) {
                 inputs.files(debugCompileJars)
             }
