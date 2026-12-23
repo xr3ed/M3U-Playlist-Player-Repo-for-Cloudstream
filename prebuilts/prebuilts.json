@@ -467,10 +467,10 @@
     "name": "MovieBoXR"
   },
   {
-    "fileHash": "sha256-6fd1a18f69d571de1777472415fcc942427cde27ac7009841d761a987b6c2e7b",
+    "fileHash": "sha256-55ef32bdad1ec4596391821bcaecd84ed8352731ef29f293ad1443dab63f1dd6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 46873,
+    "fileSize": 46202,
     "status": 1,
     "language": "id",
     "authors": [
@@ -481,7 +481,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 22,
+    "version": 23,
     "internalName": "MyHomepage",
     "description": "Beranda Kustom Tanpa Sync",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MyHomepage.cs3",
