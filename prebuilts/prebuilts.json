@@ -407,10 +407,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-c259787b9a195a9c6c92ecca52db6e8c75966d4a363e5180331183873ead1fae",
+    "fileHash": "sha256-bd6d99ec16975678b065ac5661dc1434e91b76c8d0a3eb51de664d62d28724e3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 48072,
+    "fileSize": 50885,
     "status": 1,
     "language": "id",
     "authors": [
@@ -419,7 +419,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24,
+    "version": 25,
     "internalName": "LiveEvent",
     "description": "Beranda Kustom Khusus Siaran Langsung (Live Events) dengan Sinkronisasi Ultima",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/LiveEvent.cs3",

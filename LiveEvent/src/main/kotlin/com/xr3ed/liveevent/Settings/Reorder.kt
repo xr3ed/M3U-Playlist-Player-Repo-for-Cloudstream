@@ -25,35 +25,38 @@ import kotlinx.coroutines.withContext
 class LiveEventReorder(val plugin: LiveEventPlugin) : BottomSheetDialogFragment() {
     private val sm = LiveEventStorageManager
     private var extensions = emptyArray<LiveEventUtils.ExtensionInfo>()
-    private val res: Resources = plugin.resources ?: throw Exception("Unable to read resources")
+    private val res: Resources? = plugin.resources
     private var selectedSection: LiveEventUtils.SectionInfo? = null
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        extensions = sm.fetchExtensions(requireContext())
-    }
+    private var extensionsLoaded = false
+    private var isSaving = false
 
     private fun getResId(name: String, defType: String): Int {
-        var id = res.getIdentifier(name, defType, "com.xr3ed")
-        if (id == 0) id = res.getIdentifier(name, defType, "com.xr3ed.LiveEvent")
-        if (id == 0) id = res.getIdentifier(name, defType, "com.xr3ed.liveevent")
-        if (id == 0) id = res.getIdentifier(name, defType, null)
+        val r = res ?: return 0
+        var id = r.getIdentifier(name, defType, "com.xr3ed")
+        if (id == 0) id = r.getIdentifier(name, defType, "com.xr3ed.LiveEvent")
+        if (id == 0) id = r.getIdentifier(name, defType, "com.xr3ed.liveevent")
+        if (id == 0) id = r.getIdentifier(name, defType, null)
         return id
     }
 
-    private fun getLayout(name: String, inflater: LayoutInflater, container: ViewGroup?): View {
+    private fun getLayout(name: String, inflater: LayoutInflater, container: ViewGroup?): View? {
+        val r = res ?: return null
         val id = getResId(name, "layout")
-        return inflater.inflate(res.getLayout(id), container, false)
+        if (id == 0) return null
+        return runCatching { inflater.inflate(r.getLayout(id), container, false) }.getOrNull()
     }
 
-    private fun getDrawable(name: String): Drawable {
+    private fun getDrawable(name: String): Drawable? {
+        val r = res ?: return null
         val id = getResId(name, "drawable")
-        return res.getDrawable(id, null) ?: throw Exception("Unable to find drawable $name")
+        if (id == 0) return null
+        return runCatching { r.getDrawable(id, null) }.getOrNull()
     }
 
-    private fun <T : View> View.findView(name: String): T {
+    private fun <T : View> View.findView(name: String): T? {
         val id = getResId(name, "id")
-        return findViewById(id)
+        if (id == 0) return null
+        return runCatching { findViewById<T>(id) }.getOrNull()
     }
 
     private fun View.makeTvCompatible() {
@@ -66,24 +69,63 @@ class LiveEventReorder(val plugin: LiveEventPlugin) : BottomSheetDialogFragment(
         savedInstanceState: Bundle?
     ): View {
         val root = getLayout("reorder", inflater, container)
+            ?: return TextView(requireContext()).apply {
+                text = "Gagal memuat tampilan pengurutan. Coba restart aplikasi."
+                setPadding(48, 48, 48, 48)
+            }
 
         val saveBtn = root.findView<TextView>("save")
-        saveBtn.background = getDrawable("green_button")
-        saveBtn.setOnClickListener {
-            lifecycleScope.launch {
-                withContext(Dispatchers.IO) {
-                    sm.setCurrentExtensions(requireContext(), extensions)
-                    plugin.reload()
+        if (saveBtn != null) {
+            getDrawable("green_button")?.let { saveBtn.background = it }
+            saveBtn.isEnabled = false
+            saveBtn.setOnClickListener {
+                if (!extensionsLoaded || isSaving) return@setOnClickListener
+                val appCtx = context?.applicationContext ?: return@setOnClickListener
+                isSaving = true
+                saveBtn.isEnabled = false
+                val snapshot = extensions
+                viewLifecycleOwner.lifecycleScope.launch {
+                    val savedOk = withContext(Dispatchers.IO) {
+                        sm.setCurrentExtensions(appCtx, snapshot)
+                    }
+                    if (!isAdded) return@launch
+                    if (savedOk) {
+                        plugin.reload()
+                        showToast("Disimpan. Restart aplikasi untuk menerapkan.")
+                        try {
+                            dismissAllowingStateLoss()
+                        } catch (e: Throwable) {
+                            Log.e("LiveEvent", "Failed to dismiss reorder dialog: ${e.message}")
+                        }
+                    } else {
+                        isSaving = false
+                        saveBtn.isEnabled = true
+                        showToast("Gagal menyimpan urutan")
+                    }
                 }
-
-                showToast("Disimpan. Restart aplikasi untuk menerapkan.")
-                dismiss()
             }
         }
 
         val noSectionWarning = root.findView<TextView>("no_section_warning")
         val sectionsListView = root.findView<LinearLayout>("section_list")
-        updateSectionList(sectionsListView, inflater, container, noSectionWarning)
+        val appCtx = requireContext().applicationContext
+        viewLifecycleOwner.lifecycleScope.launch {
+            val loaded = withContext(Dispatchers.IO) {
+                try {
+                    sm.fetchExtensions(appCtx)
+                } catch (e: Throwable) {
+                    Log.e("LiveEvent", "Failed to fetch extensions for reorder: ${e.message}")
+                    emptyArray()
+                }
+            }
+            if (!isAdded || view == null) return@launch
+            extensions = loaded
+            extensionsLoaded = true
+            saveBtn?.isEnabled = true
+            if (sectionsListView != null) {
+                updateSectionList(sectionsListView, inflater, container, noSectionWarning)
+            }
+        }
 
         return root
     }
@@ -112,18 +154,23 @@ class LiveEventReorder(val plugin: LiveEventPlugin) : BottomSheetDialogFragment(
 
         var counter = displaySections.size
         displaySections.forEach { section ->
-            val sectionView = getLayout("list_section_reorder_item", inflater, container)
-            val sectionName = sectionView.findView<TextView>("section_name")
+            val sectionView = getLayout("list_section_reorder_item", inflater, container) ?: return@forEach
+            val sectionName = sectionView.findView<TextView>("section_name") ?: return@forEach
 
             if (section.priority == 0) section.priority = counter
             sectionName.text = "${section.pluginName}: ${section.name}"
 
-            sectionView.background = LayerDrawable(
-                arrayOf(
-                    ColorDrawable(if (section == selectedSection) 0x2200FF00 else Color.TRANSPARENT),
-                    getDrawable("outline")
+            val outlineDrawable = getDrawable("outline")
+            sectionView.background = if (outlineDrawable != null) {
+                LayerDrawable(
+                    arrayOf(
+                        ColorDrawable(if (section == selectedSection) 0x2200FF00 else Color.TRANSPARENT),
+                        outlineDrawable
+                    )
                 )
-            )
+            } else {
+                ColorDrawable(if (section == selectedSection) 0x2200FF00 else Color.TRANSPARENT)
+            }
 
             sectionView.setOnClickListener {
                 when (selectedSection) {
@@ -179,58 +226,59 @@ class LiveEventReorder(val plugin: LiveEventPlugin) : BottomSheetDialogFragment(
 
             val increaseBtn = sectionView.findView<ImageView>("increase")
             val decreaseBtn = sectionView.findView<ImageView>("decrease")
-            increaseBtn.setImageDrawable(getDrawable("triangle"))
-            decreaseBtn.setImageDrawable(getDrawable("triangle"))
-            decreaseBtn.rotation = 180f
+            if (increaseBtn != null) {
+                getDrawable("triangle")?.let { increaseBtn.setImageDrawable(it) }
+                increaseBtn.makeTvCompatible()
+                increaseBtn.setOnClickListener {
+                    val idx = displaySections.indexOf(section)
+                    if (idx > 0) {
+                        val newList = displaySections.toMutableList()
+                        newList.removeAt(idx)
+                        newList.add(idx - 1, section)
+                        newList.forEachIndexed { index, sec -> sec.priority = newList.size - index }
+                        updateSectionList(sectionsListView, inflater, container, noSectionWarning, newList)
 
-            increaseBtn.makeTvCompatible()
-            decreaseBtn.makeTvCompatible()
-
-            increaseBtn.setOnClickListener {
-                val idx = displaySections.indexOf(section)
-                if (idx > 0) {
-                    val newList = displaySections.toMutableList()
-                    newList.removeAt(idx)
-                    newList.add(idx - 1, section)
-                    newList.forEachIndexed { index, sec -> sec.priority = newList.size - index }
-                    updateSectionList(sectionsListView, inflater, container, noSectionWarning, newList)
-
-                    sectionsListView.post {
-                        for (i in 0 until sectionsListView.childCount) {
-                            val child = sectionsListView.getChildAt(i)
-                            val nameView = child.findView<TextView>("section_name")
-                            if (nameView.text.contains(section.name, ignoreCase = true)) {
-                                child.findView<ImageView>("increase").requestFocus()
-                                break
+                        sectionsListView.post {
+                            for (i in 0 until sectionsListView.childCount) {
+                                val child = sectionsListView.getChildAt(i)
+                                val nameView = child.findView<TextView>("section_name")
+                                if (nameView != null && nameView.text.contains(section.name, ignoreCase = true)) {
+                                    child.findView<ImageView>("increase")?.requestFocus()
+                                    break
+                                }
                             }
                         }
+                    } else {
+                        showToast("Sudah di paling atas")
                     }
-                } else {
-                    showToast("Sudah di paling atas")
                 }
             }
+            if (decreaseBtn != null) {
+                getDrawable("triangle")?.let { decreaseBtn.setImageDrawable(it) }
+                decreaseBtn.rotation = 180f
+                decreaseBtn.makeTvCompatible()
+                decreaseBtn.setOnClickListener {
+                    val idx = displaySections.indexOf(section)
+                    if (idx < displaySections.lastIndex) {
+                        val newList = displaySections.toMutableList()
+                        newList.removeAt(idx)
+                        newList.add(idx + 1, section)
+                        newList.forEachIndexed { index, sec -> sec.priority = newList.size - index }
+                        updateSectionList(sectionsListView, inflater, container, noSectionWarning, newList)
 
-            decreaseBtn.setOnClickListener {
-                val idx = displaySections.indexOf(section)
-                if (idx < displaySections.lastIndex) {
-                    val newList = displaySections.toMutableList()
-                    newList.removeAt(idx)
-                    newList.add(idx + 1, section)
-                    newList.forEachIndexed { index, sec -> sec.priority = newList.size - index }
-                    updateSectionList(sectionsListView, inflater, container, noSectionWarning, newList)
-
-                    sectionsListView.post {
-                        for (i in 0 until sectionsListView.childCount) {
-                            val child = sectionsListView.getChildAt(i)
-                            val nameView = child.findView<TextView>("section_name")
-                            if (nameView.text.contains(section.name, ignoreCase = true)) {
-                                child.findView<ImageView>("decrease").requestFocus()
-                                break
+                        sectionsListView.post {
+                            for (i in 0 until sectionsListView.childCount) {
+                                val child = sectionsListView.getChildAt(i)
+                                val nameView = child.findView<TextView>("section_name")
+                                if (nameView != null && nameView.text.contains(section.name, ignoreCase = true)) {
+                                    child.findView<ImageView>("decrease")?.requestFocus()
+                                    break
+                                }
                             }
                         }
+                    } else {
+                        showToast("Sudah di paling bawah")
                     }
-                } else {
-                    showToast("Sudah di paling bawah")
                 }
             }
 
@@ -240,14 +288,8 @@ class LiveEventReorder(val plugin: LiveEventPlugin) : BottomSheetDialogFragment(
     }
 
     override fun onDetach() {
-        super.onDetach()
         val act = activity ?: plugin.activity
-        if (act != null && !act.isFinishing && !act.isDestroyed && !act.supportFragmentManager.isStateSaved) {
-            try {
-                LiveEventSettings(plugin).show(act.supportFragmentManager, "LiveEventSettingsDialog")
-            } catch (e: Exception) {
-                Log.e("LiveEvent", "Failed to restore settings dialog: ${e.message}")
-            }
-        }
+        super.onDetach()
+        plugin.showSettingsDeferred(act)
     }
 }

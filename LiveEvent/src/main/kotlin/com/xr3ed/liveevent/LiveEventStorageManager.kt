@@ -1,14 +1,15 @@
 package com.xr3ed.liveevent
 
 import android.content.Context
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
-import com.fasterxml.jackson.module.kotlin.readValue
 import com.lagradost.api.Log
 import com.lagradost.cloudstream3.CloudStreamApp
 import com.lagradost.cloudstream3.utils.DataStore.getKey
+import com.lagradost.cloudstream3.utils.DataStore.getSharedPrefs
 import com.lagradost.cloudstream3.utils.DataStore.setKey
 import com.xr3ed.liveevent.LiveEventUtils.ExtensionInfo
 import com.xr3ed.liveevent.LiveEventUtils.SectionInfo
+import org.json.JSONArray
+import org.json.JSONObject
 
 object LiveEventStorageManager {
     // Kunci GENERAL (tidak mengandung kata 'list', 'home', atau 'layout')
@@ -23,7 +24,74 @@ object LiveEventStorageManager {
     const val KEY_LEGACY_EXT_NAME = "live_event_ext_name_on_home"
     const val KEY_LEGACY_EXTENSIONS = "LIVE_EVENT_EXTENSIONS_LIST"
 
-    private val mapper = jacksonObjectMapper()
+    fun sectionFromJson(json: String): SectionInfo? {
+        return try {
+            val obj = JSONObject(json)
+            SectionInfo(
+                name = obj.optString("name", ""),
+                url = obj.optString("url", ""),
+                pluginName = obj.optString("pluginName", ""),
+                enabled = obj.optBoolean("enabled", false),
+                priority = obj.optInt("priority", 0)
+            )
+        } catch (e: Throwable) {
+            Log.e("LiveEvent", "Failed to parse section JSON: ${e.message}")
+            null
+        }
+    }
+
+    fun extensionsToJson(value: Array<ExtensionInfo>): String {
+        val arr = JSONArray()
+        for (ext in value) {
+            val extObj = JSONObject()
+            extObj.put("name", ext.name ?: JSONObject.NULL)
+            val secArr = JSONArray()
+            ext.sections?.forEach { sec ->
+                secArr.put(
+                    JSONObject().apply {
+                        put("name", sec.name)
+                        put("url", sec.url)
+                        put("pluginName", sec.pluginName)
+                        put("enabled", sec.enabled)
+                        put("priority", sec.priority)
+                    }
+                )
+            }
+            extObj.put("sections", if (ext.sections != null) secArr else JSONObject.NULL)
+            arr.put(extObj)
+        }
+        return arr.toString()
+    }
+
+    fun extensionsFromJson(json: String): Array<ExtensionInfo> {
+        val arr = JSONArray(json)
+        val result = ArrayList<ExtensionInfo>(arr.length())
+        for (i in 0 until arr.length()) {
+            val extObj = arr.optJSONObject(i) ?: continue
+            val extName = if (extObj.isNull("name")) null else extObj.optString("name", "")
+            val secArr = extObj.optJSONArray("sections")
+            val sections = if (secArr != null) {
+                val secList = ArrayList<SectionInfo>(secArr.length())
+                for (j in 0 until secArr.length()) {
+                    val secObj = secArr.optJSONObject(j) ?: continue
+                    secList.add(
+                        SectionInfo(
+                            name = secObj.optString("name", ""),
+                            url = secObj.optString("url", ""),
+                            pluginName = secObj.optString("pluginName", extName ?: ""),
+                            enabled = secObj.optBoolean("enabled", false),
+                            priority = secObj.optInt("priority", 0)
+                        )
+                    )
+                }
+                secList.toTypedArray()
+            } else {
+                null
+            }
+            result.add(ExtensionInfo(name = extName, sections = sections))
+        }
+        return result.toTypedArray()
+    }
 
     fun getExtNameOnHome(context: Context? = null): Boolean {
         val ctx = context ?: LiveEventPlugin.context ?: CloudStreamApp.context
@@ -76,44 +144,50 @@ object LiveEventStorageManager {
             }
         }
 
-        // 2. Fallback baca dari legacy JSON format
+        // 2. Fallback baca dari legacy JSON format via org.json (hindari kotlin-reflect/StackOverflowError)
         try {
-            val legacy = ctx.getKey<Array<ExtensionInfo>>(KEY_LEGACY_EXTENSIONS)
-            if (legacy != null && legacy.isNotEmpty()) {
-                val list = mutableListOf<SectionInfo>()
-                legacy.forEach { ext ->
-                    ext.sections?.forEach { sec ->
-                        list.add(sec)
+            val rawLegacy = ctx.getSharedPrefs().getString(KEY_LEGACY_EXTENSIONS, null)
+            if (!rawLegacy.isNullOrBlank() && rawLegacy.trim().startsWith("[")) {
+                val legacy = extensionsFromJson(rawLegacy)
+                if (legacy.isNotEmpty()) {
+                    val list = mutableListOf<SectionInfo>()
+                    legacy.forEach { ext ->
+                        ext.sections?.forEach { sec ->
+                            list.add(sec)
+                        }
                     }
+                    return list
                 }
-                return list
             }
         } catch (_: Throwable) {}
 
-        // 3. Fallback baca dari ULTIMA_EXTENSIONS_LIST jika data dipulihkan lewat Ultima Sync
+        // 3. Fallback baca dari ULTIMA_EXTENSIONS_LIST via org.json jika data dipulihkan lewat Ultima Sync
         try {
-            val ultimaExts = ctx.getKey<Array<ExtensionInfo>>("ULTIMA_EXTENSIONS_LIST")
-            val liveEntry = ultimaExts?.find { it.name == "🔴 Live Event" || it.name == "Live Event" }
-            if (liveEntry != null && !liveEntry.sections.isNullOrEmpty()) {
-                val list = mutableListOf<SectionInfo>()
-                liveEntry.sections?.forEach { sec ->
-                    val parts = sec.url.split("||")
-                    if (parts.size >= 3) {
-                        list.add(
-                            SectionInfo(
-                                name = parts[1].trim(),
-                                url = parts[2].trim(),
-                                pluginName = parts[0].trim(),
-                                enabled = sec.enabled,
-                                priority = sec.priority
+            val rawUltima = ctx.getSharedPrefs().getString("ULTIMA_EXTENSIONS_LIST", null)
+            if (!rawUltima.isNullOrBlank() && rawUltima.trim().startsWith("[")) {
+                val ultimaExts = extensionsFromJson(rawUltima)
+                val liveEntry = ultimaExts.find { it.name == "🔴 Live Event" || it.name == "Live Event" }
+                if (liveEntry != null && !liveEntry.sections.isNullOrEmpty()) {
+                    val list = mutableListOf<SectionInfo>()
+                    liveEntry.sections?.forEach { sec ->
+                        val parts = sec.url.split("||")
+                        if (parts.size >= 3) {
+                            list.add(
+                                SectionInfo(
+                                    name = parts[1].trim(),
+                                    url = parts[2].trim(),
+                                    pluginName = parts[0].trim(),
+                                    enabled = sec.enabled,
+                                    priority = sec.priority
+                                )
                             )
-                        )
-                    } else {
-                        list.add(sec)
+                        } else {
+                            list.add(sec)
+                        }
                     }
-                }
-                if (list.isNotEmpty()) {
-                    return list
+                    if (list.isNotEmpty()) {
+                        return list
+                    }
                 }
             }
         } catch (_: Throwable) {}
@@ -121,26 +195,34 @@ object LiveEventStorageManager {
         return emptyList()
     }
 
-    fun saveSections(context: Context?, sections: List<SectionInfo>) {
-        val ctx = context ?: LiveEventPlugin.context ?: CloudStreamApp.context ?: return
-        // Simpan sebagai plain text String persis seperti M3UPlaylistPlayer
-        val raw = sections.joinToString("\n") {
-            "${it.pluginName}||${it.name}||${it.url}||${it.enabled}||${it.priority}"
-        }
-        // Simpan ke kunci GENERAL (kategori GENERAL di Ultima phisher98)
-        ctx.setKey(KEY_SAVED_SECTIONS_DATA, raw)
-        ctx.setKey(KEY_LIVE_EVENTS_CONFIG, raw)
-        ctx.setKey(KEY_SAVED_SECTIONS_LIST, raw)
-        ctx.setKey(KEY_FALLBACK_LIVE_SECTIONS, raw)
-        ctx.setKey(KEY_LEGACY_SECTIONS_LIST, raw)
+    fun saveSections(context: Context?, sections: List<SectionInfo>): Boolean {
+        val ctx = context ?: LiveEventPlugin.context ?: CloudStreamApp.context ?: return false
+        return try {
+            // Simpan sebagai plain text String persis seperti M3UPlaylistPlayer
+            val raw = sections.joinToString("\n") {
+                "${it.pluginName}||${it.name}||${it.url}||${it.enabled}||${it.priority}"
+            }
+            // Simpan ke kunci GENERAL (kategori GENERAL di Ultima phisher98)
+            ctx.setKey(KEY_SAVED_SECTIONS_DATA, raw)
+            ctx.setKey(KEY_LIVE_EVENTS_CONFIG, raw)
+            ctx.setKey(KEY_SAVED_SECTIONS_LIST, raw)
+            ctx.setKey(KEY_FALLBACK_LIVE_SECTIONS, raw)
+            ctx.setKey(KEY_LEGACY_SECTIONS_LIST, raw)
 
-        // Juga simpan ke format legacy untuk kompatibilitas ganda
-        try {
-            val grouped = sections.groupBy { it.pluginName }.map { (pName, sList) ->
-                ExtensionInfo(name = pName, sections = sList.toTypedArray())
-            }.toTypedArray()
-            ctx.setKey(KEY_LEGACY_EXTENSIONS, grouped)
-        } catch (_: Throwable) {}
+            // Simpan format legacy sebagai raw JSON array tanpa Jackson/kotlin-reflect
+            try {
+                val grouped = sections.groupBy { it.pluginName }.map { (pName, sList) ->
+                    ExtensionInfo(name = pName, sections = sList.toTypedArray())
+                }.toTypedArray()
+                ctx.getSharedPrefs().edit().putString(KEY_LEGACY_EXTENSIONS, extensionsToJson(grouped)).commit()
+            } catch (e: Throwable) {
+                Log.e("LiveEvent", "Failed to save legacy extensions JSON: ${e.message}")
+            }
+            true
+        } catch (e: Throwable) {
+            Log.e("LiveEvent", "Failed to save sections: ${e.stackTraceToString()}")
+            false
+        }
     }
 
     fun getCurrentExtensions(context: Context? = null): Array<ExtensionInfo> {
@@ -153,9 +235,9 @@ object LiveEventStorageManager {
         return emptyArray()
     }
 
-    fun setCurrentExtensions(context: Context?, value: Array<ExtensionInfo>) {
+    fun setCurrentExtensions(context: Context?, value: Array<ExtensionInfo>): Boolean {
         val allSections = value.flatMap { it.sections?.asList() ?: emptyList() }
-        saveSections(context, allSections)
+        return saveSections(context, allSections)
     }
 
     fun deleteAllData(context: Context?) {

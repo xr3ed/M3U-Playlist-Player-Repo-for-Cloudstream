@@ -15,6 +15,7 @@ import android.widget.TextView
 import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AlertDialog
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment
+import com.lagradost.api.Log
 import com.lagradost.cloudstream3.CommonActivity.showToast
 import com.lagradost.cloudstream3.utils.AppContextUtils.setDefaultFocus
 import com.xr3ed.liveevent.LiveEventPlugin
@@ -86,12 +87,21 @@ class LiveEventSettings(val plugin: LiveEventPlugin) : BottomSheetDialogFragment
         configBtn.setImageDrawable(getDrawable("edit_icon"))
         configBtn.makeTvCompatible()
         configBtn.setOnClickListener {
-            val configure = LiveEventConfigureExtensions(plugin)
-            configure.show(
-                activity?.supportFragmentManager ?: throw Exception("Gagal membuka pengaturan"),
-                ""
-            )
-            dismiss()
+            val act = activity ?: plugin.activity
+            if (act != null && !act.isFinishing && !act.isDestroyed && !act.supportFragmentManager.isStateSaved) {
+                try {
+                    val fm = act.supportFragmentManager
+                    if (fm.findFragmentByTag(LiveEventPlugin.CONFIGURE_DIALOG_TAG) == null) {
+                        LiveEventConfigureExtensions(plugin).show(fm, LiveEventPlugin.CONFIGURE_DIALOG_TAG)
+                    }
+                    dismissAllowingStateLoss()
+                } catch (e: Throwable) {
+                    Log.e("LiveEvent", "Failed to open configure dialog: ${e.message}")
+                    showToast("Gagal membuka pengaturan")
+                }
+            } else {
+                showToast("Gagal membuka pengaturan")
+            }
         }
 
         // Reorder Button
@@ -99,12 +109,21 @@ class LiveEventSettings(val plugin: LiveEventPlugin) : BottomSheetDialogFragment
         reorderBtn.setImageDrawable(getDrawable("edit_icon"))
         reorderBtn.makeTvCompatible()
         reorderBtn.setOnClickListener {
-            val reorder = LiveEventReorder(plugin)
-            reorder.show(
-                activity?.supportFragmentManager ?: throw Exception("Gagal membuka pengurutan"),
-                ""
-            )
-            dismiss()
+            val act = activity ?: plugin.activity
+            if (act != null && !act.isFinishing && !act.isDestroyed && !act.supportFragmentManager.isStateSaved) {
+                try {
+                    val fm = act.supportFragmentManager
+                    if (fm.findFragmentByTag(LiveEventPlugin.REORDER_DIALOG_TAG) == null) {
+                        LiveEventReorder(plugin).show(fm, LiveEventPlugin.REORDER_DIALOG_TAG)
+                    }
+                    dismissAllowingStateLoss()
+                } catch (e: Throwable) {
+                    Log.e("LiveEvent", "Failed to open reorder dialog: ${e.message}")
+                    showToast("Gagal membuka pengurutan")
+                }
+            } else {
+                showToast("Gagal membuka pengurutan")
+            }
         }
 
         // Toggle Switch
@@ -260,9 +279,9 @@ class LiveEventSettings(val plugin: LiveEventPlugin) : BottomSheetDialogFragment
     }
 
     private fun restartApp() {
-        val context = requireContext().applicationContext
-        val intent = context.packageManager.getLaunchIntentForPackage(context.packageName)
-        intent?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+        val context = context?.applicationContext ?: plugin.activity?.applicationContext ?: return
+        val intent = context.packageManager.getLaunchIntentForPackage(context.packageName) ?: return
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
         context.startActivity(intent)
         Runtime.getRuntime().exit(0)
     }

@@ -1,7 +1,5 @@
 package com.xr3ed.liveevent
 
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
-import com.fasterxml.jackson.module.kotlin.readValue
 import com.lagradost.api.Log
 import com.lagradost.cloudstream3.ErrorLoadingException
 import com.lagradost.cloudstream3.HomePageList
@@ -18,7 +16,6 @@ import com.lagradost.cloudstream3.newHomePageResponse
 import com.lagradost.cloudstream3.newMovieLoadResponse
 import com.lagradost.cloudstream3.newMovieSearchResponse
 import com.lagradost.cloudstream3.toNewSearchResponseList
-import com.lagradost.cloudstream3.utils.AppUtils
 import com.xr3ed.liveevent.LiveEventUtils.SectionInfo
 import com.lagradost.cloudstream3.SubtitleFile
 import com.lagradost.cloudstream3.utils.ExtractorLink
@@ -167,7 +164,7 @@ class LiveEvent(val plugin: LiveEventPlugin) : MainAPI() {
             } catch (e: Throwable) {
                 // Fallback parsing for legacy JSON format
                 try {
-                    val section = AppUtils.parseJson<SectionInfo>(request.data)
+                    val section = LiveEventStorageManager.sectionFromJson(request.data) ?: return null
                     var provider = LiveEventUtils.findProvider(section.pluginName)
                     if (provider == null) {
                         kotlinx.coroutines.delay(400)
