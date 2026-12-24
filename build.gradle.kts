@@ -265,7 +265,7 @@ subprojects {
                     "-keep class kotlin.Metadata { *; }",
                     "-keep public class $pluginCls { public <init>(); public void load(...); }",
 "-keep public class com.cloudstreamxr.CloudstreamXRPairing { public static java.lang.String requestPairingCodeJson(android.content.Context); }",
-                    "-keep,allowshrinking class * extends com.lagradost.cloudstream3.MainAPI { public <init>(...); }",
+                    "-keep,allowshrinking class !com.xr3ed.core.gate.** extends com.lagradost.cloudstream3.MainAPI { public <init>(...); }",
                     "-keep,allowshrinking class * extends com.lagradost.cloudstream3.utils.ExtractorApi { public <init>(...); }",
                     "-keep class * extends com.fasterxml.jackson.core.type.TypeReference { *; }",
                     "-keep class * extends com.google.gson.reflect.TypeToken { *; }",
