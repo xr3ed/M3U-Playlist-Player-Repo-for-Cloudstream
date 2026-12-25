@@ -319,10 +319,10 @@
   },
   {
     "iconUrl": "https://kepalabergetar.cfd/wp-content/uploads/2023/08/fav.png",
-    "fileHash": "sha256-a7408372881f0df1188f5da68c6dd9cc8f7e254a502906135af01295f32dacbf",
+    "fileHash": "sha256-247bece860416ef0171ad3f89f4bca03d73d63679cbee570ec05a115cea78ee9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 72677,
+    "fileSize": 74524,
     "status": 1,
     "language": "ms",
     "authors": [
@@ -333,9 +333,9 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "KepalaBergetarXR",
-    "description": "Kepala Bergetar ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Tonton Drama Melayu, Telefilem & Filem Online",
+    "description": "Kepala Bergetar — Tonton Drama Melayu, Telefilem & Filem Online",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/KepalaBergetarXR.cs3",
     "name": "KepalaBergetarXR"
   },
