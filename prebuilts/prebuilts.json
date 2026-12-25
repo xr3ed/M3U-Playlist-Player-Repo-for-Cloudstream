@@ -319,10 +319,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-73bdbf27f78507801c3d3935e48c0997d69e8fe30079b687324fa105ab1101be",
+    "fileHash": "sha256-7a6a29a8a04e1e60b2cb4ef7cde42a2993997f39436c99ec5bc2670e138dade9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 95683,
+    "fileSize": 95702,
     "status": 1,
     "language": "id",
     "authors": [
@@ -331,7 +331,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "IonTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Event IonTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/IonTV.cs3",
