@@ -642,10 +642,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-2d5e85ae39b03075ebdfa527be8a39d90b9ff540ec7bbd685d7211b263c739e5",
+    "fileHash": "sha256-2f8b23163a0197a9a1bd5cf18c8d4314bd2cceac730c0a1955366404c6777388",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 67177,
+    "fileSize": 72165,
     "status": 1,
     "language": "id",
     "authors": [
@@ -654,7 +654,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 34,
+    "version": 35,
     "internalName": "SportsurgeXR",
     "description": "Ekstensi Cloudstream untuk streaming olahraga langsung dari SportsurgeXR",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SportsurgeXR.cs3",
