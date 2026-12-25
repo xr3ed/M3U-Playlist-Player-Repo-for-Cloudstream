@@ -598,10 +598,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-8a12a3bd217fdd7901435ed9058702722b600c8edf9c0877162baa16f3c0f6fd",
+    "fileHash": "sha256-ba0cfda6dbc617ed6eecb882b2c98d3bfe645f4820c522ac29fec376dfc4cf24",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 78610,
+    "fileSize": 78402,
     "status": 1,
     "language": "id",
     "authors": [
@@ -610,7 +610,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 96,
+    "version": 97,
     "internalName": "RBTVPlus",
     "description": "Ekstensi Cloudstream untuk streaming olahraga langsung dari RBTV+",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RBTVPlus.cs3",
