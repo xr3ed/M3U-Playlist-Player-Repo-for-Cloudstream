@@ -531,10 +531,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://s13.nontonanimeid.boats&size=%size%",
-    "fileHash": "sha256-3e13893aaf3f8194c2f015e19512245c7d98b36e13e21b53ce858b8966e42f22",
+    "fileHash": "sha256-0b810e600165683cc2729f21d935f73321603a0b4dab7786f0a91be9abcc110a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 117391,
+    "fileSize": 131194,
     "status": 1,
     "language": "id",
     "authors": [
@@ -545,9 +545,9 @@
       "Anime",
       "OVA"
     ],
-    "version": 57,
+    "version": 58,
     "internalName": "NontonAnimeIDXR",
-    "description": "NontonAnimeID ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Streaming Anime Subtitle Indonesia (#Anime NontonAnimeIDXR)",
+    "description": "NontonAnimeID — Streaming Anime Subtitle Indonesia (#Anime NontonAnimeIDXR)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/NontonAnimeIDXR.cs3",
     "name": "NontonAnimeIDXR"
   },
