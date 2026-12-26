@@ -489,10 +489,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/MovieBoXR.png",
-    "fileHash": "sha256-cfc26ae3e491eab5358a705f53fc2c6dd5e135781dd72ef0b2acdd8341ed8c7e",
+    "fileHash": "sha256-4cf928b316d7d3984702c7bcf51dfa39a58e116dce80f3febca96149436421bf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 142853,
+    "fileSize": 143569,
     "status": 1,
     "language": "id",
     "authors": [
@@ -502,7 +502,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 67,
+    "version": 68,
     "internalName": "MovieBoXR",
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MovieBoXR.cs3",
