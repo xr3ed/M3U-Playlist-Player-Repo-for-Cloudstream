@@ -190,10 +190,10 @@
     "name": "DracinAIO"
   },
   {
-    "fileHash": "sha256-4ba601df19bf1ae1bcaa76d4cd1ba5a5cb60a348ed2a69232f822dd2afade0a1",
+    "fileHash": "sha256-40c47ee88df3e9437c42f790ad23232f906c33d2c90cafda6798abe7a643e332",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 94305,
+    "fileSize": 96804,
     "status": 1,
     "language": "id",
     "authors": [
@@ -202,7 +202,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 106,
+    "version": 107,
     "internalName": "DracinAioV2",
     "description": "Ekstensi DracinAio V2 - #Dracin All in One [Backup]",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAioV2.cs3",
@@ -879,10 +879,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-f4c8cf479dfb5ca79bb190dc17790738e0dcce099918e18104a993e6782c3208",
+    "fileHash": "sha256-1d62b099a0f38d062f56aea4b965188421e16c1c955b2ec37755635d18115809",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 203555,
+    "fileSize": 190130,
     "status": 1,
     "language": "id",
     "authors": [
@@ -892,7 +892,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 113,
+    "version": 114,
     "internalName": "xr3edFlix",
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
