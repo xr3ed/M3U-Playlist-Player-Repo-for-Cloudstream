@@ -317,11 +317,11 @@
     "name": "HaruFilmXR"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
-    "fileHash": "sha256-1125e6017366e8ad00e93d0cbc0852915b7d91788cc6a001667bafc20c908c61",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z4.idlixku.com&sz=%size%",
+    "fileHash": "sha256-86b8f98205578286a504052e4f22e16d19ef0a04535b07c77009ac3d4e35a6c0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 112772,
+    "fileSize": 113689,
     "status": 1,
     "language": "id",
     "authors": [
@@ -333,7 +333,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "version": 90,
+    "version": 91,
     "internalName": "idliXR",
     "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
