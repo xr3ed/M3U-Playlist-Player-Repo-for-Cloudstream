@@ -295,11 +295,11 @@
     "name": "GudangFilmXR"
   },
   {
-    "iconUrl": "https://harufilm.web.id/images/apple-touch-icon.png",
-    "fileHash": "sha256-c26d4f96a0663a47d8f57ea2c4872bb6bf7f85914b611c440bf8d9fb82f2dc39",
+    "iconUrl": "https://harufilm.eu.cc/images/apple-touch-icon.png",
+    "fileHash": "sha256-73c73f60758a92f7a3577b47de26cafed1961c31dbd62578f4a35792286bbe44",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 174242,
+    "fileSize": 173921,
     "status": 1,
     "language": "id",
     "authors": [
@@ -310,7 +310,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 24,
+    "version": 25,
     "internalName": "HaruFilmXR",
     "description": "HaruFilm ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Streaming Film, Series, Anime, dan Dokumenter Subtitle Indonesia.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/HaruFilmXR.cs3",
