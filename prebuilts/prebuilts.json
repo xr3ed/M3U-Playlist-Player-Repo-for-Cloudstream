@@ -171,10 +171,10 @@
     "name": "DopamineTV"
   },
   {
-    "fileHash": "sha256-f10ae0f0d7fc9066f04af3eb9d4b2decff3f42ed4067cc6de3690e7c15c1b147",
+    "fileHash": "sha256-a50b4794f656fba75a2c33ef8fa97bbc0a5bf4c11962f8a9a179ddc280695869",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 183678,
+    "fileSize": 183686,
     "status": 1,
     "language": "id",
     "authors": [
@@ -183,7 +183,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 52,
+    "version": 53,
     "internalName": "DracinAIO",
     "description": "Ekstensi Cloudstream untuk menonton drama pendek dari berbagai provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAIO.cs3",
