@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-8ac577aa511c58beaed4fea492de980449dec8d61a9284b4304ee09f90bf4c7b",
+    "fileHash": "sha256-996bce50a43222ace4b1b71ce3725552fee723a18185a354ab5894b4489b7b09",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 239297,
+    "fileSize": 239332,
     "status": 1,
     "language": "id",
     "authors": [
@@ -80,7 +80,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 30,
+    "version": 32,
     "internalName": "BoneTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Sport Event BoneTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BoneTV.cs3",
@@ -152,10 +152,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-e86d1a3ee98de16949e639cdcc913f1d6d006429b0a58dfbcd5e01100872c1bc",
+    "fileHash": "sha256-543ad5c8e852b33deb5583ef48bb7f47d364280e12cfe95709b0391c418696db",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 239960,
+    "fileSize": 239994,
     "status": 1,
     "language": "id",
     "authors": [
@@ -164,7 +164,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 36,
+    "version": 38,
     "internalName": "DopamineTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Event DopamineTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DopamineTV.cs3",
@@ -341,10 +341,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-f08af5353de4aa14c5d07ce2de96c1518bebf86f38351163f665331f4c6ab744",
+    "fileHash": "sha256-db7aa5fe3730091172b27f115129d7e16222af8123a21b701693a00b356ef962",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 208669,
+    "fileSize": 208704,
     "status": 1,
     "language": "id",
     "authors": [
@@ -353,7 +353,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 8,
+    "version": 10,
     "internalName": "IonTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Event IonTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/IonTV.cs3",
@@ -879,10 +879,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-679ad87b2f4bb82f99211138032e64ebb85cc7eaf3881acb60b78eefd7bcd7ed",
+    "fileHash": "sha256-8fe9670b2a55c6b8283404b6a0f711f6d6c4c4d69c28c92102b78c8646a5d266",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 422274,
+    "fileSize": 422385,
     "status": 1,
     "language": "id",
     "authors": [
@@ -892,7 +892,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 118,
+    "version": 120,
     "internalName": "xr3edFlix",
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
@@ -900,10 +900,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
-    "fileHash": "sha256-271846f6c9b3743ee08e46887309e25c38d2453e70ba27cc0bf31ffc9441da86",
+    "fileHash": "sha256-43a7e9803bde4a5dafc9dd6970f678e74e9deea04291e470874179bbac482054",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 561224,
+    "fileSize": 561322,
     "status": 1,
     "language": "live",
     "authors": [
@@ -912,7 +912,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 198,
+    "version": 200,
     "internalName": "xr3edTV",
     "description": "Siaran Langsung Olahraga Realtime (Live Sports) dan Saluran TV 24/7 Nasional maupun Mancanegara",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edTV.cs3",
