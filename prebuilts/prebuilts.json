@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
-    "fileHash": "sha256-3516842d6b76a05da2a90685cacf6eed236a6cd7286de011ae50e0273ef6717a",
+    "fileHash": "sha256-d4bc81051995b96a077a80a773479d9226bd88b6e84d9d100aab6c9a4a8d8aeb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 107427,
+    "fileSize": 107475,
     "status": 1,
     "language": "id",
     "authors": [
@@ -80,7 +80,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 26,
+    "version": 27,
     "internalName": "BoneTV",
     "description": "Ekstensi Cloudstream untuk TV Live & Live Sport Event BoneTV",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BoneTV.cs3",
@@ -132,10 +132,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/support_icon.png",
-    "fileHash": "sha256-af698bcf02001ffbe3066e9f39a71cc140a41587c87ee517ac7f58000ce13c5c",
+    "fileHash": "sha256-80ae8c18112258df5bd59f071e8d70a30541967110283ebdaf7e8d58cc4793a8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 133289,
+    "fileSize": 135371,
     "status": 1,
     "language": "id",
     "authors": [
@@ -144,7 +144,7 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 46,
+    "version": 47,
     "internalName": "CloudstreamXR",
     "description": "CloudstreamXR Core Service",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CloudstreamXR.cs3",
