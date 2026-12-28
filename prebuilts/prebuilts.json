@@ -879,10 +879,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-c85c7b22814d0b0fd1789098bf8a8bf34a6fdec3ffbb495f11429fa4cae2add8",
+    "fileHash": "sha256-282bcdb830da0aeb55df2b73a68358a5601a11d050145a1c0df612f26dbd3844",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 423092,
+    "fileSize": 425067,
     "status": 1,
     "language": "id",
     "authors": [
@@ -892,7 +892,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 122,
+    "version": 123,
     "internalName": "xr3edFlix",
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",

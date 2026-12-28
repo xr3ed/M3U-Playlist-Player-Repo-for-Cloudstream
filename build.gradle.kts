@@ -272,6 +272,7 @@ subprojects {
                     "-keep @com.fasterxml.jackson.annotation.JsonIgnoreProperties class ** { *; }",
                     "-keep @kotlinx.serialization.Serializable class ** { *; }",
                     "-keepclassmembers class * { @kotlinx.serialization.SerialName <fields>; @com.fasterxml.jackson.annotation.JsonProperty <fields>; @com.fasterxml.jackson.annotation.JsonProperty <methods>; @com.google.gson.annotations.SerializedName <fields>; }",
+                    "-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }",
                     "-keepclasseswithmembers class * { public *** component1(); *; }",
                 )
 
