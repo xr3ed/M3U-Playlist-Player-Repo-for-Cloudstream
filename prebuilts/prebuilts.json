@@ -190,10 +190,10 @@
     "name": "DracinAIO"
   },
   {
-    "fileHash": "sha256-4a004abe1501dc3b83d009d7a2266ea4f5168cc890d42c82329e6b9bf13a5590",
+    "fileHash": "sha256-6ef0397edb29b44106bd593fe933e83670a931a45b245cc9b736bb790542912c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 204663,
+    "fileSize": 206380,
     "status": 1,
     "language": "id",
     "authors": [
@@ -202,7 +202,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 114,
+    "version": 115,
     "internalName": "DracinAioV2",
     "description": "Ekstensi DracinAio V2 - #Dracin All in One [Backup]",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/DracinAioV2.cs3",
@@ -318,10 +318,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=z4.idlixku.com&sz=%size%",
-    "fileHash": "sha256-bc0a4cf2aeadb76393ecc484a383177d240210c3ee72961fd848a5fb50a61887",
+    "fileHash": "sha256-f308687e2bfa4ab4822a914dfc4d88216de293728fbe051697d6e1b0d55788bc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 267263,
+    "fileSize": 269030,
     "status": 1,
     "language": "id",
     "authors": [
@@ -333,7 +333,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "version": 99,
+    "version": 100,
     "internalName": "idliXR",
     "description": "Idlix provider with active-domain API routing, detail URL normalization, provider session lifecycle, and session redeem playback flow.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/idliXR.cs3",
@@ -489,10 +489,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/MovieBoXR.png",
-    "fileHash": "sha256-45b8dacda165f89c3a5c42e412efd2fb9d23d1bab4739ccb5ca3cb6878eccacc",
+    "fileHash": "sha256-5ebbeeaa865ead6ad9d986ec7406caa661abc82c65dd85dbf20c3b8762d7d8d9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 313242,
+    "fileSize": 315032,
     "status": 1,
     "language": "id",
     "authors": [
@@ -502,7 +502,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 78,
+    "version": 79,
     "internalName": "MovieBoXR",
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/MovieBoXR.cs3",
@@ -879,10 +879,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-6d0e2d8d84ef1f8962a23d21a0f3f0e041837ce91d4aefcd552b201154f0935a",
+    "fileHash": "sha256-7ff6ca7d0539ad309ff833bdac307f3902306f86af1288028a93a9f939a76768",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 429658,
+    "fileSize": 431402,
     "status": 1,
     "language": "id",
     "authors": [
@@ -892,7 +892,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 126,
+    "version": 127,
     "internalName": "xr3edFlix",
     "description": "Ekstensi Cloudstream untuk menonton Film dan TV Series gratis dari autoembed",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edFlix.cs3",
