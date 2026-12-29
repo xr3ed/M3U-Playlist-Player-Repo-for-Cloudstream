@@ -110,10 +110,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "sha256-7e3d34caadde75f6e6075a84944aa191782cb5bd446fb7b395a793150f46342f",
+    "fileHash": "854f95944fd46599993fbfedd8c0f343bf6256c7109db92951185217d0c54f65",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 153048,
+    "fileSize": 154843,
     "status": 1,
     "language": "id",
     "authors": [
@@ -124,7 +124,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "CinemaXR",
     "description": "CinemaXR — Streaming Film, Serial, dan Anime Sub/Dub Indo (CloudFront HLS)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CinemaXR.cs3",
@@ -640,10 +640,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rebahinxxi3.website&size=%size%",
-    "fileHash": "sha256-a89f7bbcc0cfcb6738f90df22015e9208218ffab18b0e0d53c04f6ef1517d586",
+    "fileHash": "db8ff20f8392f180e943925db21d3655aba449a9ff289b65c549fe595d960b74",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 214093,
+    "fileSize": 216724,
     "status": 1,
     "language": "id",
     "authors": [
@@ -654,7 +654,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "RebahinXR",
     "description": "RebahinXR â€” Streaming Film & Series Subtitle Indonesia dari rebahinxxi3.website.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/RebahinXR.cs3",
