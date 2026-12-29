@@ -88,10 +88,10 @@
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
-    "fileHash": "2c2d70debf0221b40922b745c93e2e40edb8f405cd7d5d441e554fa93837c980",
+    "fileHash": "25d26e39ffa3c0f468e548ae6b428436bf701357ffc7f63ed842b92c100497ff",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 258090,
+    "fileSize": 258137,
     "status": 1,
     "language": "id",
     "authors": [
@@ -102,7 +102,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "BstationXR",
     "description": "Bstation (Bilibili TV) - Streaming Anime, Donghua & Film Subtitle Indonesia",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/BstationXR.cs3",
