@@ -110,10 +110,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/icon/icon.png",
-    "fileHash": "854f95944fd46599993fbfedd8c0f343bf6256c7109db92951185217d0c54f65",
+    "fileHash": "a3251c06e3e40385a842f3ba75a0189a4b0ce654cc4303965ec9f90daca89f9a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 154843,
+    "fileSize": 203929,
     "status": 1,
     "language": "id",
     "authors": [
@@ -124,7 +124,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "CinemaXR",
     "description": "CinemaXR — Streaming Film, Serial, dan Anime Sub/Dub Indo (CloudFront HLS)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/CinemaXR.cs3",
