@@ -684,12 +684,12 @@
   },
   {
     "iconUrl": "https://sflixs.com/icons/apple-touch-icon.png",
-    "fileHash": "sha256-a6a2dba923e08a9d2bb3c28b137368079f4b96c51747c1e9aac70eafc39c7b1f",
+    "fileHash": "sha256-d74516100f5e31a5a8a72938a03ba17b1023a25505009ee35c498f464dea5138",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 209907,
+    "fileSize": 220293,
     "status": 1,
-    "language": "id",
+    "language": "en",
     "authors": [
       "xr3ed"
     ],
@@ -697,9 +697,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "SflixXR",
-    "description": "SFlix — Streaming Film & Serial TV HD Multi-Server dengan Metadata TMDB & Subtitle Lengkap.",
+    "description": "SFlix — Watch HD Movies & TV Series Multi-Server with TMDB Metadata & Subtitles.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SflixXR.cs3",
     "name": "SflixXR"
   },
