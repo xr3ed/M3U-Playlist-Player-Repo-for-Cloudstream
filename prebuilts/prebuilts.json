@@ -662,10 +662,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=samehadaku.care&sz=%size%",
-    "fileHash": "sha256-e22131c8c507ecfd1e34f6b8d8b4c6a0bf7044e5226ff18a465d47703b421900",
+    "fileHash": "sha256-70b0735f3ccc42508b5d380fd07481e4c179f2bf48a40ced3f996ff5d11c9460",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 208119,
+    "fileSize": 209891,
     "status": 1,
     "language": "id",
     "authors": [
@@ -676,7 +676,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 64,
+    "version": 65,
     "internalName": "SamehadakuXR",
     "description": "Samehadaku ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Streaming & Download Anime Subtitle Indonesia (#Anime SamehadakuXR)",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SamehadakuXR.cs3",
