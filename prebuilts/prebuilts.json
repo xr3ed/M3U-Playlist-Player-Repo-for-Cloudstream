@@ -921,10 +921,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/main/live_icon.png",
-    "fileHash": "sha256-4267e44928396f7646995eed7bcce0f5908916f6c5d374693082cc4eaee1766f",
+    "fileHash": "sha256-dd4b3f85baf0f1b2f650f81d3813a95094e1cf1104d590481957f90a080b8b7c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 557982,
+    "fileSize": 559421,
     "status": 1,
     "language": "live",
     "authors": [
@@ -933,7 +933,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 206,
+    "version": 207,
     "internalName": "xr3edTV",
     "description": "Siaran Langsung Olahraga Realtime (Live Sports) dan Saluran TV 24/7 Nasional maupun Mancanegara",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/xr3edTV.cs3",
