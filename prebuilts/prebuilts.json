@@ -427,10 +427,10 @@
   },
   {
     "iconUrl": "https://assets.lk21.party/favicons/apple-icon-144x144.png",
-    "fileHash": "sha256-7759cc043d8e9c32c882462e38528203280a7c5f8bae67677397dfde6f3bf398",
+    "fileHash": "sha256-c5ef679652f834e190d454d2db7fa96f8543fc213cbf2440d1d0eddddaa44bb7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 233772,
+    "fileSize": 250434,
     "status": 1,
     "language": "id",
     "authors": [
@@ -441,7 +441,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "LayarKacaXR",
     "description": "LayarKaca ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â provider film dan series subtitle Indonesia dengan kategori LK21/Nontondrama lengkap serta parser API/player yang diperkuat.",
     "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/LayarKacaXR.cs3",
