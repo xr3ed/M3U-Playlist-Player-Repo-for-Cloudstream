@@ -684,10 +684,10 @@
   },
   {
     "iconUrl": "https://sflixs.com/icons/apple-touch-icon.png",
-    "fileHash": "sha256-8bcd31c1520792ded2cf4527acc1fa9d3c821b526ddbeb65bf9cf805c2e40c98",
+    "fileHash": "sha256-18920135724d649986012cbfd2884eb34b77b7e38f161eb71238267f1cd04c17",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
-    "fileSize": 220293,
+    "fileSize": 218283,
     "status": 1,
     "language": "en",
     "authors": [
