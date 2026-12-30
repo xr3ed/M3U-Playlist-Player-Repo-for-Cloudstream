@@ -683,6 +683,27 @@
     "name": "SamehadakuXR"
   },
   {
+    "iconUrl": "https://sflixs.com/icons/apple-touch-icon.png",
+    "fileHash": "sha256-a6a2dba923e08a9d2bb3c28b137368079f4b96c51747c1e9aac70eafc39c7b1f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream",
+    "fileSize": 209907,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "xr3ed"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "SflixXR",
+    "description": "SFlix — Streaming Film & Serial TV HD Multi-Server dengan Metadata TMDB & Subtitle Lengkap.",
+    "url": "https://raw.githubusercontent.com/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream/builds/SflixXR.cs3",
+    "name": "SflixXR"
+  },
+  {
     "iconUrl": "https://cdn.jsdelivr.net/gh/xr3ed/M3U-Playlist-Player-Repo-for-Cloudstream@main/live_icon.png",
     "fileHash": "sha256-98154a67f70b00e3cf8e8de0d7e765a5023d09ba1b983776e67b847252e3bccc",
     "apiVersion": 1,
