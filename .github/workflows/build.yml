@@ -176,10 +176,10 @@ jobs:
           git tag "build-${{ github.run_number }}" --force
           git push "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" "build-${{ github.run_number }}" --force
           
-          # Hubungkan ke remote dan bersihkan tag lama (sisakan 5 terbaru)
+          # Hubungkan ke remote dan bersihkan tag lama (sisakan 30 terbaru agar cache manifest klien tidak 404)
           git remote add origin "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           git fetch --tags
-          OLD_TAGS=$(git tag -l "build-*" --sort=creatordate | head -n -5)
+          OLD_TAGS=$(git tag -l "build-*" --sort=creatordate | head -n -30)
           for tag in $OLD_TAGS; do
             echo "Deleting old tag: $tag"
             git tag -d "$tag" || true
